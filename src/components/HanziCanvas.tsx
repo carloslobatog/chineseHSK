@@ -58,6 +58,8 @@ export function HanziCanvas({
   onSelectComponentChar,
   onQuizComplete,
 }: HanziCanvasProps) {
+  const frameRef = useRef<HTMLDivElement | null>(null);
+  const shakeTimerRef = useRef<number | null>(null);
   const targetRef = useRef<HTMLDivElement | null>(null);
   const writerRef = useRef<HanziWriter | null>(null);
   const onQuizCompleteRef = useRef(onQuizComplete);
@@ -80,7 +82,6 @@ export function HanziCanvas({
   const [backwardsMistakes, setBackwardsMistakes] = useState(0);
   const [mistakesOnCurrentStroke, setMistakesOnCurrentStroke] = useState(0);
   const [mistakeStrokes, setMistakeStrokes] = useState<number[]>([]);
-  const [mistakePulse, setMistakePulse] = useState(0);
   const [feedback, setFeedback] = useState<{
     tone: 'neutral' | 'error' | 'warning' | 'success';
     text: string;
@@ -99,6 +100,30 @@ export function HanziCanvas({
   });
 
   const radStrokeSet = useMemo(() => new Set(radStrokes), [radStrokes]);
+
+  const triggerMistakeShake = useCallback(() => {
+    const el = frameRef.current;
+    if (!el) return;
+    if (shakeTimerRef.current !== null) {
+      window.clearTimeout(shakeTimerRef.current);
+    }
+    el.classList.remove('shake-error');
+    // Forzar reflow para reiniciar la animación CSS sin desmontar el SVG de HanziWriter
+    void el.offsetWidth;
+    el.classList.add('shake-error');
+    shakeTimerRef.current = window.setTimeout(() => {
+      el.classList.remove('shake-error');
+      shakeTimerRef.current = null;
+    }, 380);
+  }, []);
+
+  useEffect(() => {
+    return () => {
+      if (shakeTimerRef.current !== null) {
+        window.clearTimeout(shakeTimerRef.current);
+      }
+    };
+  }, []);
 
   const resetQuizState = useCallback(
     (strokeCount: number) => {
@@ -145,7 +170,7 @@ export function HanziCanvas({
           setBackwardsMistakes(tracker.backwardsMistakes);
           setMistakesOnCurrentStroke(strokeData.mistakesOnStroke);
           setMistakeStrokes(Array.from(tracker.mistakeStrokeSet).sort((a, b) => a - b));
-          setMistakePulse((n) => n + 1);
+          triggerMistakeShake();
 
           const strokeNumber = strokeData.strokeNum + 1;
           if (strokeData.isBackwards) {
@@ -212,7 +237,7 @@ export function HanziCanvas({
         },
       });
     },
-    [resetQuizState],
+    [resetQuizState, triggerMistakeShake],
   );
 
   // Cargar radStrokes reales desde la caché local para la barra de trazos paso a paso
@@ -391,8 +416,25 @@ export function HanziCanvas({
   const handleSkipStroke = () => {
     const writer = writerRef.current;
     if (!writer || quizSummary || currentStrokeIdx >= entry.strokeCount) return;
-    quizTrackerRef.current.mistakeStrokeSet.add(currentStrokeIdx);
+    const skippedIdx = currentStrokeIdx;
+    const nextIdx = skippedIdx + 1;
+    quizTrackerRef.current.mistakeStrokeSet.add(skippedIdx);
     setMistakeStrokes(Array.from(quizTrackerRef.current.mistakeStrokeSet).sort((a, b) => a - b));
+    setCurrentStrokeIdx(nextIdx);
+    setMistakesOnCurrentStroke(0);
+    setStrokeStatuses((prev) =>
+      prev.map((st, idx) => {
+        if (idx === skippedIdx) return 'corrected';
+        if (idx === nextIdx) return 'active';
+        return st;
+      }),
+    );
+    if (nextIdx < entry.strokeCount) {
+      setFeedback({
+        tone: 'warning',
+        text: `Trazo ${skippedIdx + 1} saltado · Siguiente: trazo ${nextIdx + 1} de ${entry.strokeCount}.`,
+      });
+    }
     writer.skipQuizStroke();
   };
 
@@ -467,10 +509,10 @@ export function HanziCanvas({
 
         {/* Cuadrícula caligráfica Mi-zi-ge (米字格) + SVG de HanziWriter */}
         <div
-          key={`frame-${mistakePulse}`}
+          ref={frameRef}
           className={`mizige-frame ${mode === 'quiz' ? 'is-quiz' : ''} ${
-            mistakePulse > 0 && feedback.tone === 'error' ? 'shake-error' : ''
-          } ${quizSummary ? 'is-complete' : ''}`}
+            quizSummary ? 'is-complete' : ''
+          }`}
         >
           <svg
             className="mizige-grid"
