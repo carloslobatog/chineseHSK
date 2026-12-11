@@ -1,0 +1,11 @@
+node_modules
+dist
+dist-ssr
+dev-dist
+*.tsbuildinfo
+*.local
+.env
+.env.local
+.env.*.local
+scripts/.cache
+.DS_Store

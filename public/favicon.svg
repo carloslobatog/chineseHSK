@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Hanzi HSK">
+  <defs>
+    <linearGradient id="sealBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#D14434" />
+      <stop offset="100%" stop-color="#A82C1E" />
+    </linearGradient>
+  </defs>
+  <!-- Warm Xuan paper card background -->
+  <rect width="512" height="512" rx="112" fill="#F8F5EE" />
+  <!-- Subtle Mi-zi-ge calligraphy grid -->
+  <g stroke="#E3D9C6" stroke-width="4" stroke-dasharray="10 10" fill="none">
+    <line x1="256" y1="48" x2="256" y2="464" />
+    <line x1="48" y1="256" x2="464" y2="256" />
+    <line x1="72" y1="72" x2="440" y2="440" />
+    <line x1="440" y1="72" x2="72" y2="440" />
+  </g>
+  <!-- Cinnabar seal frame -->
+  <rect x="64" y="64" width="384" height="384" rx="68" fill="url(#sealBg)" />
+  <rect x="84" y="84" width="344" height="344" rx="52" fill="none" stroke="#F8F5EE" stroke-width="8" opacity="0.32" />
+  <!-- Stylized brush strokes of 汉 (hàn) as clean geometric vector paths -->
+  <g fill="#FFFDF9" stroke="#FFFDF9" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Left water radical 氵 (3 brush drops) -->
+    <path d="M 142 152 C 160 162 175 174 185 190 C 175 198 164 196 156 186 C 148 176 141 164 142 152 Z" />
+    <path d="M 124 226 C 144 234 162 246 172 260 C 162 270 150 268 142 258 C 134 248 125 237 124 226 Z" />
+    <path d="M 134 366 C 146 334 161 298 176 274 C 184 278 184 290 176 312 C 166 340 154 366 146 378 C 139 384 130 378 134 366 Z" />
+    <!-- Right component 又 -->
+    <path d="M 218 176 L 352 168 C 366 167 374 178 368 192 C 344 248 308 300 258 342 C 236 360 212 374 192 382 C 184 378 186 368 196 360 C 244 326 286 278 320 202 L 222 208 C 208 209 204 177 218 176 Z" />
+    <path d="M 228 214 C 244 214 256 226 272 250 C 296 286 330 326 376 356 C 386 362 384 378 366 382 C 350 384 334 376 316 360 C 282 328 254 286 230 242 C 222 228 220 214 228 214 Z" />
+  </g>
+</svg>

@@ -1,0 +1,3611 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-11T11:07:45.976Z",
+  "stats": {
+    "total": 100,
+    "hsk1": 50,
+    "hsk2": 50
+  },
+  "items": [
+    {
+      "id": 1,
+      "hskLevel": 1,
+      "category": "Verbos básicos",
+      "sentence": "我___学生。",
+      "fullSentence": "我是学生。",
+      "pinyin": "Wǒ ___ xuésheng.",
+      "fullPinyin": "Wǒ shì xuésheng.",
+      "translationEs": "Yo soy estudiante.",
+      "answer": "是",
+      "answerPinyin": "shì",
+      "answerMeaningEs": "ser",
+      "options": [
+        {
+          "hanzi": "是",
+          "pinyin": "shì",
+          "meaningEs": "ser"
+        },
+        {
+          "hanzi": "有",
+          "pinyin": "yǒu",
+          "meaningEs": "tener / haber"
+        },
+        {
+          "hanzi": "在",
+          "pinyin": "zài",
+          "meaningEs": "estar en"
+        },
+        {
+          "hanzi": "去",
+          "pinyin": "qù",
+          "meaningEs": "ir"
+        }
+      ],
+      "explanationEs": "是 (shì) conecta el sujeto con un sustantivo («ser estudiante»)."
+    },
+    {
+      "id": 2,
+      "hskLevel": 1,
+      "category": "Saludos y nombres",
+      "sentence": "你___什么名字？",
+      "fullSentence": "你叫什么名字？",
+      "pinyin": "Nǐ ___ shénme míngzi?",
+      "fullPinyin": "Nǐ jiào shénme míngzi?",
+      "translationEs": "¿Cómo te llamas?",
+      "answer": "叫",
+      "answerPinyin": "jiào",
+      "answerMeaningEs": "llamarse",
+      "options": [
+        {
+          "hanzi": "说",
+          "pinyin": "shuō",
+          "meaningEs": "hablar / decir"
+        },
+        {
+          "hanzi": "叫",
+          "pinyin": "jiào",
+          "meaningEs": "llamarse"
+        },
+        {
+          "hanzi": "听",
+          "pinyin": "tīng",
+          "meaningEs": "escuchar"
+        },
+        {
+          "hanzi": "读",
+          "pinyin": "dú",
+          "meaningEs": "leer"
+        }
+      ],
+      "explanationEs": "叫 (jiào) significa «llamarse» en la expresión estándar 你叫什么名字？"
+    },
+    {
+      "id": 3,
+      "hskLevel": 1,
+      "category": "Pronombres interrogativos",
+      "sentence": "她是从___来的？",
+      "fullSentence": "她是从哪儿来的？",
+      "pinyin": "Tā shì cóng ___ lái de?",
+      "fullPinyin": "Tā shì cóng nǎr lái de?",
+      "translationEs": "¿De dónde viene ella?",
+      "answer": "哪儿",
+      "answerPinyin": "nǎr",
+      "answerMeaningEs": "dónde",
+      "options": [
+        {
+          "hanzi": "谁",
+          "pinyin": "shéi",
+          "meaningEs": "quién"
+        },
+        {
+          "hanzi": "什么",
+          "pinyin": "shénme",
+          "meaningEs": "qué"
+        },
+        {
+          "hanzi": "哪儿",
+          "pinyin": "nǎr",
+          "meaningEs": "dónde"
+        },
+        {
+          "hanzi": "几",
+          "pinyin": "jǐ",
+          "meaningEs": "cuántos"
+        }
+      ],
+      "explanationEs": "哪儿 (nǎr) pregunta por un lugar («dónde»)."
+    },
+    {
+      "id": 4,
+      "hskLevel": 1,
+      "category": "Partícula 的",
+      "sentence": "这是我___汉语书。",
+      "fullSentence": "这是我的汉语书。",
+      "pinyin": "Zhè shì wǒ ___ Hànyǔ shū.",
+      "fullPinyin": "Zhè shì wǒ de Hànyǔ shū.",
+      "translationEs": "Este es mi libro de chino.",
+      "answer": "的",
+      "answerPinyin": "de",
+      "answerMeaningEs": "partícula posesiva",
+      "options": [
+        {
+          "hanzi": "的",
+          "pinyin": "de",
+          "meaningEs": "partícula posesiva"
+        },
+        {
+          "hanzi": "了",
+          "pinyin": "le",
+          "meaningEs": "acción completada"
+        },
+        {
+          "hanzi": "吗",
+          "pinyin": "ma",
+          "meaningEs": "partícula interrogativa"
+        },
+        {
+          "hanzi": "呢",
+          "pinyin": "ne",
+          "meaningEs": "¿y...?"
+        }
+      ],
+      "explanationEs": "的 (de) indica posesión o pertenencia entre el poseedor y el sustantivo."
+    },
+    {
+      "id": 5,
+      "hskLevel": 1,
+      "category": "Negación",
+      "sentence": "我___是老师，我是学生。",
+      "fullSentence": "我不是老师，我是学生。",
+      "pinyin": "Wǒ ___ shì lǎoshī, wǒ shì xuésheng.",
+      "fullPinyin": "Wǒ bù shì lǎoshī, wǒ shì xuésheng.",
+      "translationEs": "No soy profesor, soy estudiante.",
+      "answer": "不",
+      "answerPinyin": "bù",
+      "answerMeaningEs": "no (presente / 是)",
+      "options": [
+        {
+          "hanzi": "没",
+          "pinyin": "méi",
+          "meaningEs": "no (con 有 / pasado)"
+        },
+        {
+          "hanzi": "不",
+          "pinyin": "bù",
+          "meaningEs": "no (presente / 是)"
+        },
+        {
+          "hanzi": "很",
+          "pinyin": "hěn",
+          "meaningEs": "muy"
+        },
+        {
+          "hanzi": "都",
+          "pinyin": "dōu",
+          "meaningEs": "todos"
+        }
+      ],
+      "explanationEs": "El verbo 是 (shì) siempre se niega con 不 (bù), nunca con 没."
+    },
+    {
+      "id": 6,
+      "hskLevel": 1,
+      "category": "Negación con 有",
+      "sentence": "我___有姐姐，我只有一个哥哥。",
+      "fullSentence": "我没有姐姐，我只有一个哥哥。",
+      "pinyin": "Wǒ ___ yǒu jiějie, wǒ zhǐ yǒu yí gè gēge.",
+      "fullPinyin": "Wǒ méi yǒu jiějie, wǒ zhǐ yǒu yí gè gēge.",
+      "translationEs": "No tengo hermana mayor, solo tengo un hermano mayor.",
+      "answer": "没",
+      "answerPinyin": "méi",
+      "answerMeaningEs": "no (con 有)",
+      "options": [
+        {
+          "hanzi": "没",
+          "pinyin": "méi",
+          "meaningEs": "no (con 有)"
+        },
+        {
+          "hanzi": "不",
+          "pinyin": "bù",
+          "meaningEs": "no"
+        },
+        {
+          "hanzi": "太",
+          "pinyin": "tài",
+          "meaningEs": "demasiado"
+        },
+        {
+          "hanzi": "也",
+          "pinyin": "yě",
+          "meaningEs": "también"
+        }
+      ],
+      "explanationEs": "El verbo 有 (yǒu, tener/haber) siempre se niega con 没 (méi): 没有."
+    },
+    {
+      "id": 7,
+      "hskLevel": 1,
+      "category": "Ubicación",
+      "sentence": "小猫___桌子下面。",
+      "fullSentence": "小猫在桌子下面。",
+      "pinyin": "Xiǎomāo ___ zhuōzi xiàmiàn.",
+      "fullPinyin": "Xiǎomāo zài zhuōzi xiàmiàn.",
+      "translationEs": "El gatito está debajo de la mesa.",
+      "answer": "在",
+      "answerPinyin": "zài",
+      "answerMeaningEs": "estar en",
+      "options": [
+        {
+          "hanzi": "是",
+          "pinyin": "shì",
+          "meaningEs": "ser"
+        },
+        {
+          "hanzi": "去",
+          "pinyin": "qù",
+          "meaningEs": "ir"
+        },
+        {
+          "hanzi": "在",
+          "pinyin": "zài",
+          "meaningEs": "estar en"
+        },
+        {
+          "hanzi": "住",
+          "pinyin": "zhù",
+          "meaningEs": "vivir"
+        }
+      ],
+      "explanationEs": "在 (zài) indica ubicación espacial («estar en»)."
+    },
+    {
+      "id": 8,
+      "hskLevel": 1,
+      "category": "Clasificadores",
+      "sentence": "桌子上有三___书。",
+      "fullSentence": "桌子上有三本书。",
+      "pinyin": "Zhuōzi shàng yǒu sān ___ shū.",
+      "fullPinyin": "Zhuōzi shàng yǒu sān běn shū.",
+      "translationEs": "Hay tres libros encima de la mesa.",
+      "answer": "本",
+      "answerPinyin": "běn",
+      "answerMeaningEs": "clasificador de libros",
+      "options": [
+        {
+          "hanzi": "个",
+          "pinyin": "gè",
+          "meaningEs": "clasificador general"
+        },
+        {
+          "hanzi": "块",
+          "pinyin": "kuài",
+          "meaningEs": "yuan / trozo"
+        },
+        {
+          "hanzi": "岁",
+          "pinyin": "suì",
+          "meaningEs": "años de edad"
+        },
+        {
+          "hanzi": "本",
+          "pinyin": "běn",
+          "meaningEs": "clasificador de libros"
+        }
+      ],
+      "explanationEs": "本 (běn) es el clasificador específico para libros y cuadernos."
+    },
+    {
+      "id": 9,
+      "hskLevel": 1,
+      "category": "Clasificadores",
+      "sentence": "这___苹果很好吃。",
+      "fullSentence": "这个苹果很好吃。",
+      "pinyin": "Zhè ___ píngguǒ hěn hǎochī.",
+      "fullPinyin": "Zhè gè píngguǒ hěn hǎochī.",
+      "translationEs": "Esta manzana está muy rica.",
+      "answer": "个",
+      "answerPinyin": "gè",
+      "answerMeaningEs": "clasificador general",
+      "options": [
+        {
+          "hanzi": "个",
+          "pinyin": "gè",
+          "meaningEs": "clasificador general"
+        },
+        {
+          "hanzi": "本",
+          "pinyin": "běn",
+          "meaningEs": "para libros"
+        },
+        {
+          "hanzi": "些",
+          "pinyin": "xiē",
+          "meaningEs": "algunos (plural)"
+        },
+        {
+          "hanzi": "点",
+          "pinyin": "diǎn",
+          "meaningEs": "hora / un poco"
+        }
+      ],
+      "explanationEs": "个 (gè) se usa para frutas individuales y objetos generales."
+    },
+    {
+      "id": 10,
+      "hskLevel": 1,
+      "category": "Verbos cotidianos",
+      "sentence": "早上我喜欢___茶。",
+      "fullSentence": "早上我喜欢喝茶。",
+      "pinyin": "Zǎoshang wǒ xǐhuan ___ chá.",
+      "fullPinyin": "Zǎoshang wǒ xǐhuan hē chá.",
+      "translationEs": "Por la mañana me gusta beber té.",
+      "answer": "喝",
+      "answerPinyin": "hē",
+      "answerMeaningEs": "beber",
+      "options": [
+        {
+          "hanzi": "吃",
+          "pinyin": "chī",
+          "meaningEs": "comer"
+        },
+        {
+          "hanzi": "喝",
+          "pinyin": "hē",
+          "meaningEs": "beber"
+        },
+        {
+          "hanzi": "看",
+          "pinyin": "kàn",
+          "meaningEs": "mirar / leer"
+        },
+        {
+          "hanzi": "买",
+          "pinyin": "mǎi",
+          "meaningEs": "comprar"
+        }
+      ],
+      "explanationEs": "Para líquidos como té (茶) o agua (水) se usa 喝 (hē, beber)."
+    },
+    {
+      "id": 11,
+      "hskLevel": 1,
+      "category": "Verbos cotidianos",
+      "sentence": "中午我们去饭店___中国菜。",
+      "fullSentence": "中午我们去饭店吃中国菜。",
+      "pinyin": "Zhōngwǔ wǒmen qù fàndiàn ___ Zhōngguó cài.",
+      "fullPinyin": "Zhōngwǔ wǒmen qù fàndiàn chī Zhōngguó cài.",
+      "translationEs": "Al mediodía vamos al restaurante a comer comida china.",
+      "answer": "吃",
+      "answerPinyin": "chī",
+      "answerMeaningEs": "comer",
+      "options": [
+        {
+          "hanzi": "吃",
+          "pinyin": "chī",
+          "meaningEs": "comer"
+        },
+        {
+          "hanzi": "喝",
+          "pinyin": "hē",
+          "meaningEs": "beber"
+        },
+        {
+          "hanzi": "做",
+          "pinyin": "zuò",
+          "meaningEs": "hacer / cocinar"
+        },
+        {
+          "hanzi": "开",
+          "pinyin": "kāi",
+          "meaningEs": "abrir / conducir"
+        }
+      ],
+      "explanationEs": "En el restaurante vamos a comer (吃, chī) platos chinos (中国菜)."
+    },
+    {
+      "id": 12,
+      "hskLevel": 1,
+      "category": "Preguntas cerradas",
+      "sentence": "你是中国人___？",
+      "fullSentence": "你是中国人吗？",
+      "pinyin": "Nǐ shì Zhōngguórén ___?",
+      "fullPinyin": "Nǐ shì Zhōngguórén ma?",
+      "translationEs": "¿Eres chino?",
+      "answer": "吗",
+      "answerPinyin": "ma",
+      "answerMeaningEs": "partícula de pregunta sí/no",
+      "options": [
+        {
+          "hanzi": "呢",
+          "pinyin": "ne",
+          "meaningEs": "¿y tú?"
+        },
+        {
+          "hanzi": "了",
+          "pinyin": "le",
+          "meaningEs": "cambio / pasado"
+        },
+        {
+          "hanzi": "吗",
+          "pinyin": "ma",
+          "meaningEs": "partícula de pregunta sí/no"
+        },
+        {
+          "hanzi": "的",
+          "pinyin": "de",
+          "meaningEs": "posesivo"
+        }
+      ],
+      "explanationEs": "吗 (ma) al final convierte una oración afirmativa en pregunta de sí o no."
+    },
+    {
+      "id": 13,
+      "hskLevel": 1,
+      "category": "Partícula 呢",
+      "sentence": "我很好，你___？",
+      "fullSentence": "我很好，你呢？",
+      "pinyin": "Wǒ hěn hǎo, nǐ ___?",
+      "fullPinyin": "Wǒ hěn hǎo, nǐ ne?",
+      "translationEs": "Estoy muy bien, ¿y tú?",
+      "answer": "呢",
+      "answerPinyin": "ne",
+      "answerMeaningEs": "¿y...? (devuelve la pregunta)",
+      "options": [
+        {
+          "hanzi": "吗",
+          "pinyin": "ma",
+          "meaningEs": "pregunta sí/no"
+        },
+        {
+          "hanzi": "呢",
+          "pinyin": "ne",
+          "meaningEs": "¿y...? (devuelve la pregunta)"
+        },
+        {
+          "hanzi": "的",
+          "pinyin": "de",
+          "meaningEs": "posesivo"
+        },
+        {
+          "hanzi": "了",
+          "pinyin": "le",
+          "meaningEs": "acción completada"
+        }
+      ],
+      "explanationEs": "呢 (ne) devuelve la misma pregunta al interlocutor: 你呢？ («¿y tú?»)."
+    },
+    {
+      "id": 14,
+      "hskLevel": 1,
+      "category": "Adverbios",
+      "sentence": "我们___喜欢学汉语。",
+      "fullSentence": "我们都喜欢学汉语。",
+      "pinyin": "Wǒmen ___ xǐhuan xué Hànyǔ.",
+      "fullPinyin": "Wǒmen dōu xǐhuan xué Hànyǔ.",
+      "translationEs": "A todos nosotros nos gusta estudiar chino.",
+      "answer": "都",
+      "answerPinyin": "dōu",
+      "answerMeaningEs": "todos",
+      "options": [
+        {
+          "hanzi": "很",
+          "pinyin": "hěn",
+          "meaningEs": "muy"
+        },
+        {
+          "hanzi": "太",
+          "pinyin": "tài",
+          "meaningEs": "demasiado"
+        },
+        {
+          "hanzi": "和",
+          "pinyin": "hé",
+          "meaningEs": "y (conector)"
+        },
+        {
+          "hanzi": "都",
+          "pinyin": "dōu",
+          "meaningEs": "todos"
+        }
+      ],
+      "explanationEs": "都 (dōu, todos) se coloca siempre delante del verbo o adjetivo."
+    },
+    {
+      "id": 15,
+      "hskLevel": 1,
+      "category": "Adverbios",
+      "sentence": "他是学生，我___是学生。",
+      "fullSentence": "他是学生，我也是学生。",
+      "pinyin": "Tā shì xuésheng, wǒ ___ shì xuésheng.",
+      "fullPinyin": "Tā shì xuésheng, wǒ yě shì xuésheng.",
+      "translationEs": "Él es estudiante y yo también soy estudiante.",
+      "answer": "也",
+      "answerPinyin": "yě",
+      "answerMeaningEs": "también",
+      "options": [
+        {
+          "hanzi": "也",
+          "pinyin": "yě",
+          "meaningEs": "también"
+        },
+        {
+          "hanzi": "都",
+          "pinyin": "dōu",
+          "meaningEs": "todos"
+        },
+        {
+          "hanzi": "很",
+          "pinyin": "hěn",
+          "meaningEs": "muy"
+        },
+        {
+          "hanzi": "不",
+          "pinyin": "bù",
+          "meaningEs": "no"
+        }
+      ],
+      "explanationEs": "也 (yě, también) precede directamente al verbo 是."
+    },
+    {
+      "id": 16,
+      "hskLevel": 1,
+      "category": "Verbos modales",
+      "sentence": "我___说一点儿汉语。",
+      "fullSentence": "我会说一点儿汉语。",
+      "pinyin": "Wǒ ___ shuō yìdiǎnr Hànyǔ.",
+      "fullPinyin": "Wǒ huì shuō yìdiǎnr Hànyǔ.",
+      "translationEs": "Sé hablar un poco de chino.",
+      "answer": "会",
+      "answerPinyin": "huì",
+      "answerMeaningEs": "saber hacer (habilidad aprendida)",
+      "options": [
+        {
+          "hanzi": "想",
+          "pinyin": "xiǎng",
+          "meaningEs": "querer / pensar"
+        },
+        {
+          "hanzi": "爱",
+          "pinyin": "ài",
+          "meaningEs": "amar"
+        },
+        {
+          "hanzi": "会",
+          "pinyin": "huì",
+          "meaningEs": "saber hacer (habilidad aprendida)"
+        },
+        {
+          "hanzi": "叫",
+          "pinyin": "jiào",
+          "meaningEs": "llamarse"
+        }
+      ],
+      "explanationEs": "会 (huì) expresa una habilidad aprendida, como hablar un idioma."
+    },
+    {
+      "id": 17,
+      "hskLevel": 1,
+      "category": "Verbos modales",
+      "sentence": "今天下午我___去商店买衣服。",
+      "fullSentence": "今天下午我想去商店买衣服。",
+      "pinyin": "Jīntiān xiàwǔ wǒ ___ qù shāngdiàn mǎi yīfu.",
+      "fullPinyin": "Jīntiān xiàwǔ wǒ xiǎng qù shāngdiàn mǎi yīfu.",
+      "translationEs": "Esta tarde quiero ir a la tienda a comprar ropa.",
+      "answer": "想",
+      "answerPinyin": "xiǎng",
+      "answerMeaningEs": "querer / desear",
+      "options": [
+        {
+          "hanzi": "想",
+          "pinyin": "xiǎng",
+          "meaningEs": "querer / desear"
+        },
+        {
+          "hanzi": "会",
+          "pinyin": "huì",
+          "meaningEs": "saber hacer"
+        },
+        {
+          "hanzi": "在",
+          "pinyin": "zài",
+          "meaningEs": "estar en"
+        },
+        {
+          "hanzi": "认识",
+          "pinyin": "rènshi",
+          "meaningEs": "conocer"
+        }
+      ],
+      "explanationEs": "想 (xiǎng) expresa deseo o intención («querer hacer algo»)."
+    },
+    {
+      "id": 18,
+      "hskLevel": 1,
+      "category": "Verbos modales",
+      "sentence": "明天我有时间，___和你一起去。",
+      "fullSentence": "明天我有时间，能和你一起去。",
+      "pinyin": "Míngtiān wǒ yǒu shíjiān, ___ hé nǐ yìqǐ qù.",
+      "fullPinyin": "Míngtiān wǒ yǒu shíjiān, néng hé nǐ yìqǐ qù.",
+      "translationEs": "Mañana tengo tiempo, puedo ir contigo.",
+      "answer": "能",
+      "answerPinyin": "néng",
+      "answerMeaningEs": "poder (posibilidad)",
+      "options": [
+        {
+          "hanzi": "想",
+          "pinyin": "xiǎng",
+          "meaningEs": "querer"
+        },
+        {
+          "hanzi": "能",
+          "pinyin": "néng",
+          "meaningEs": "poder (posibilidad)"
+        },
+        {
+          "hanzi": "爱",
+          "pinyin": "ài",
+          "meaningEs": "amar"
+        },
+        {
+          "hanzi": "请",
+          "pinyin": "qǐng",
+          "meaningEs": "por favor / invitar"
+        }
+      ],
+      "explanationEs": "能 (néng) indica capacidad o posibilidad dada por las circunstancias."
+    },
+    {
+      "id": 19,
+      "hskLevel": 1,
+      "category": "Precios y compras",
+      "sentence": "这个杯子___钱？",
+      "fullSentence": "这个杯子多少钱？",
+      "pinyin": "Zhège bēizi ___ qián?",
+      "fullPinyin": "Zhège bēizi duōshao qián?",
+      "translationEs": "¿Cuánto dinero cuesta esta taza?",
+      "answer": "多少",
+      "answerPinyin": "duōshao",
+      "answerMeaningEs": "cuánto",
+      "options": [
+        {
+          "hanzi": "几",
+          "pinyin": "jǐ",
+          "meaningEs": "cuántos (números pequeños)"
+        },
+        {
+          "hanzi": "什么",
+          "pinyin": "shénme",
+          "meaningEs": "qué"
+        },
+        {
+          "hanzi": "多少",
+          "pinyin": "duōshao",
+          "meaningEs": "cuánto"
+        },
+        {
+          "hanzi": "怎么",
+          "pinyin": "zěnme",
+          "meaningEs": "cómo"
+        }
+      ],
+      "explanationEs": "多少钱 (duōshao qián) es la fórmula fija para preguntar el precio."
+    },
+    {
+      "id": 20,
+      "hskLevel": 1,
+      "category": "Edad",
+      "sentence": "你女儿今年___岁了？",
+      "fullSentence": "你女儿今年几岁了？",
+      "pinyin": "Nǐ nǚ'ér jīnnián ___ suì le?",
+      "fullPinyin": "Nǐ nǚ'ér jīnnián jǐ suì le?",
+      "translationEs": "¿Cuántos años cumple tu hija este año?",
+      "answer": "几",
+      "answerPinyin": "jǐ",
+      "answerMeaningEs": "cuántos (<10 aprox.)",
+      "options": [
+        {
+          "hanzi": "几",
+          "pinyin": "jǐ",
+          "meaningEs": "cuántos (<10 aprox.)"
+        },
+        {
+          "hanzi": "什么",
+          "pinyin": "shénme",
+          "meaningEs": "qué"
+        },
+        {
+          "hanzi": "谁",
+          "pinyin": "shéi",
+          "meaningEs": "quién"
+        },
+        {
+          "hanzi": "哪",
+          "pinyin": "nǎ",
+          "meaningEs": "cuál"
+        }
+      ],
+      "explanationEs": "Para preguntar la edad de niños se usa 几岁 (jǐ suì)."
+    },
+    {
+      "id": 21,
+      "hskLevel": 1,
+      "category": "Hora",
+      "sentence": "现在___点了？",
+      "fullSentence": "现在几点了？",
+      "pinyin": "Xiànzài ___ diǎn le?",
+      "fullPinyin": "Xiànzài jǐ diǎn le?",
+      "translationEs": "¿Qué hora es ahora?",
+      "answer": "几",
+      "answerPinyin": "jǐ",
+      "answerMeaningEs": "qué (número de hora)",
+      "options": [
+        {
+          "hanzi": "多少",
+          "pinyin": "duōshao",
+          "meaningEs": "cuánto"
+        },
+        {
+          "hanzi": "几",
+          "pinyin": "jǐ",
+          "meaningEs": "qué (número de hora)"
+        },
+        {
+          "hanzi": "什么",
+          "pinyin": "shénme",
+          "meaningEs": "qué"
+        },
+        {
+          "hanzi": "怎么",
+          "pinyin": "zěnme",
+          "meaningEs": "cómo"
+        }
+      ],
+      "explanationEs": "几点 (jǐ diǎn) significa «qué hora»."
+    },
+    {
+      "id": 22,
+      "hskLevel": 1,
+      "category": "Exclamación 太…了",
+      "sentence": "今天的天气___好了！",
+      "fullSentence": "今天的天气太好了！",
+      "pinyin": "Jīntiān de tiānqì ___ hǎo le!",
+      "fullPinyin": "Jīntiān de tiānqì tài hǎo le!",
+      "translationEs": "¡El tiempo de hoy es buenísimo!",
+      "answer": "太",
+      "answerPinyin": "tài",
+      "answerMeaningEs": "demasiado / ¡qué...!",
+      "options": [
+        {
+          "hanzi": "很",
+          "pinyin": "hěn",
+          "meaningEs": "muy"
+        },
+        {
+          "hanzi": "不",
+          "pinyin": "bù",
+          "meaningEs": "no"
+        },
+        {
+          "hanzi": "都",
+          "pinyin": "dōu",
+          "meaningEs": "todos"
+        },
+        {
+          "hanzi": "太",
+          "pinyin": "tài",
+          "meaningEs": "demasiado / ¡qué...!"
+        }
+      ],
+      "explanationEs": "La estructura 太 + adjetivo + 了 expresa entusiasmo o exceso («¡qué bueno!»)."
+    },
+    {
+      "id": 23,
+      "hskLevel": 1,
+      "category": "Clima",
+      "sentence": "今天很冷，外面___雨了。",
+      "fullSentence": "今天很冷，外面下雨了。",
+      "pinyin": "Jīntiān hěn lěng, wàimiàn ___ yǔ le.",
+      "fullPinyin": "Jīntiān hěn lěng, wàimiàn xià yǔ le.",
+      "translationEs": "Hoy hace mucho frío, fuera está lloviendo.",
+      "answer": "下",
+      "answerPinyin": "xià",
+      "answerMeaningEs": "caer / llover",
+      "options": [
+        {
+          "hanzi": "下",
+          "pinyin": "xià",
+          "meaningEs": "caer / llover"
+        },
+        {
+          "hanzi": "上",
+          "pinyin": "shàng",
+          "meaningEs": "subir"
+        },
+        {
+          "hanzi": "开",
+          "pinyin": "kāi",
+          "meaningEs": "abrir"
+        },
+        {
+          "hanzi": "来",
+          "pinyin": "lái",
+          "meaningEs": "venir"
+        }
+      ],
+      "explanationEs": "下雨 (xià yǔ) es el verbo compuesto «llover» (literalmente «caer lluvia»)."
+    },
+    {
+      "id": 24,
+      "hskLevel": 1,
+      "category": "Transporte",
+      "sentence": "我每天___出租车去医院。",
+      "fullSentence": "我每天坐出租车去医院。",
+      "pinyin": "Wǒ měitiān ___ chūzūchē qù yīyuàn.",
+      "fullPinyin": "Wǒ měitiān zuò chūzūchē qù yīyuàn.",
+      "translationEs": "Todos los días voy al hospital en taxi.",
+      "answer": "坐",
+      "answerPinyin": "zuò",
+      "answerMeaningEs": "sentarse / tomar transporte",
+      "options": [
+        {
+          "hanzi": "住",
+          "pinyin": "zhù",
+          "meaningEs": "vivir"
+        },
+        {
+          "hanzi": "站",
+          "pinyin": "zhàn",
+          "meaningEs": "estar de pie"
+        },
+        {
+          "hanzi": "坐",
+          "pinyin": "zuò",
+          "meaningEs": "sentarse / tomar transporte"
+        },
+        {
+          "hanzi": "写",
+          "pinyin": "xiě",
+          "meaningEs": "escribir"
+        }
+      ],
+      "explanationEs": "坐 (zuò) se usa para tomar vehículos como taxi (出租车), tren o avión."
+    },
+    {
+      "id": 25,
+      "hskLevel": 1,
+      "category": "Transporte",
+      "sentence": "爸爸会___车。",
+      "fullSentence": "爸爸会开车。",
+      "pinyin": "Bàba huì ___ chē.",
+      "fullPinyin": "Bàba huì kāi chē.",
+      "translationEs": "Papá sabe conducir.",
+      "answer": "开",
+      "answerPinyin": "kāi",
+      "answerMeaningEs": "conducir / abrir",
+      "options": [
+        {
+          "hanzi": "坐",
+          "pinyin": "zuò",
+          "meaningEs": "viajar en"
+        },
+        {
+          "hanzi": "开",
+          "pinyin": "kāi",
+          "meaningEs": "conducir / abrir"
+        },
+        {
+          "hanzi": "看",
+          "pinyin": "kàn",
+          "meaningEs": "mirar"
+        },
+        {
+          "hanzi": "买",
+          "pinyin": "mǎi",
+          "meaningEs": "comprar"
+        }
+      ],
+      "explanationEs": "开车 (kāi chē) significa «conducir un coche»."
+    },
+    {
+      "id": 26,
+      "hskLevel": 1,
+      "category": "Comunicación",
+      "sentence": "晚上我给妈妈___电话。",
+      "fullSentence": "晚上我给妈妈打电话。",
+      "pinyin": "Wǎnshang wǒ gěi māma ___ diànhuà.",
+      "fullPinyin": "Wǎnshang wǒ gěi māma dǎ diànhuà.",
+      "translationEs": "Por la noche llamo por teléfono a mamá.",
+      "answer": "打",
+      "answerPinyin": "dǎ",
+      "answerMeaningEs": "llamar (teléfono) / golpear",
+      "options": [
+        {
+          "hanzi": "打",
+          "pinyin": "dǎ",
+          "meaningEs": "llamar (teléfono) / golpear"
+        },
+        {
+          "hanzi": "看",
+          "pinyin": "kàn",
+          "meaningEs": "ver"
+        },
+        {
+          "hanzi": "听",
+          "pinyin": "tīng",
+          "meaningEs": "escuchar"
+        },
+        {
+          "hanzi": "说",
+          "pinyin": "shuō",
+          "meaningEs": "hablar"
+        }
+      ],
+      "explanationEs": "打电话 (dǎ diànhuà) es la colocación estándar para «llamar por teléfono»."
+    },
+    {
+      "id": 27,
+      "hskLevel": 1,
+      "category": "Actividades",
+      "sentence": "周末我喜欢在家___电影。",
+      "fullSentence": "周末我喜欢在家看电影。",
+      "pinyin": "Zhōumò wǒ xǐhuan zài jiā ___ diànyǐng.",
+      "fullPinyin": "Zhōumò wǒ xǐhuan zài jiā kàn diànyǐng.",
+      "translationEs": "Los fines de semana me gusta ver películas en casa.",
+      "answer": "看",
+      "answerPinyin": "kàn",
+      "answerMeaningEs": "ver / mirar",
+      "options": [
+        {
+          "hanzi": "听",
+          "pinyin": "tīng",
+          "meaningEs": "escuchar"
+        },
+        {
+          "hanzi": "读",
+          "pinyin": "dú",
+          "meaningEs": "leer en voz alta"
+        },
+        {
+          "hanzi": "写",
+          "pinyin": "xiě",
+          "meaningEs": "escribir"
+        },
+        {
+          "hanzi": "看",
+          "pinyin": "kàn",
+          "meaningEs": "ver / mirar"
+        }
+      ],
+      "explanationEs": "看电影 (kàn diànyǐng) significa «ver una película»."
+    },
+    {
+      "id": 28,
+      "hskLevel": 1,
+      "category": "Estudio",
+      "sentence": "请跟我一起___这个汉字。",
+      "fullSentence": "请跟我一起读这个汉字。",
+      "pinyin": "Qǐng gēn wǒ yìqǐ ___ zhège Hànzì.",
+      "fullPinyin": "Qǐng gēn wǒ yìqǐ dú zhège Hànzì.",
+      "translationEs": "Por favor, lee este Hanzi conmigo.",
+      "answer": "读",
+      "answerPinyin": "dú",
+      "answerMeaningEs": "leer en voz alta",
+      "options": [
+        {
+          "hanzi": "吃",
+          "pinyin": "chī",
+          "meaningEs": "comer"
+        },
+        {
+          "hanzi": "读",
+          "pinyin": "dú",
+          "meaningEs": "leer en voz alta"
+        },
+        {
+          "hanzi": "坐",
+          "pinyin": "zuò",
+          "meaningEs": "sentarse"
+        },
+        {
+          "hanzi": "住",
+          "pinyin": "zhù",
+          "meaningEs": "vivir"
+        }
+      ],
+      "explanationEs": "读 (dú) se usa para leer en voz alta palabras, caracteres o textos."
+    },
+    {
+      "id": 29,
+      "hskLevel": 1,
+      "category": "Estudio",
+      "sentence": "我会___我的中国名字。",
+      "fullSentence": "我会写我的中国名字。",
+      "pinyin": "Wǒ huì ___ wǒ de Zhōngguó míngzi.",
+      "fullPinyin": "Wǒ huì xiě wǒ de Zhōngguó míngzi.",
+      "translationEs": "Sé escribir mi nombre chino.",
+      "answer": "写",
+      "answerPinyin": "xiě",
+      "answerMeaningEs": "escribir",
+      "options": [
+        {
+          "hanzi": "喝",
+          "pinyin": "hē",
+          "meaningEs": "beber"
+        },
+        {
+          "hanzi": "住",
+          "pinyin": "zhù",
+          "meaningEs": "vivir"
+        },
+        {
+          "hanzi": "写",
+          "pinyin": "xiě",
+          "meaningEs": "escribir"
+        },
+        {
+          "hanzi": "坐",
+          "pinyin": "zuò",
+          "meaningEs": "sentarse"
+        }
+      ],
+      "explanationEs": "写 (xiě) significa «escribir» (caracteres, nombres, textos)."
+    },
+    {
+      "id": 30,
+      "hskLevel": 1,
+      "category": "Tiempo",
+      "sentence": "___是星期一，明天是星期二。",
+      "fullSentence": "今天是星期一，明天是星期二。",
+      "pinyin": "___ shì xīngqīyī, míngtiān shì xīngqī'èr.",
+      "fullPinyin": "jīntiān shì xīngqīyī, míngtiān shì xīngqī'èr.",
+      "translationEs": "Hoy es lunes, mañana es martes.",
+      "answer": "今天",
+      "answerPinyin": "jīntiān",
+      "answerMeaningEs": "hoy",
+      "options": [
+        {
+          "hanzi": "今天",
+          "pinyin": "jīntiān",
+          "meaningEs": "hoy"
+        },
+        {
+          "hanzi": "昨天",
+          "pinyin": "zuótiān",
+          "meaningEs": "ayer"
+        },
+        {
+          "hanzi": "明年",
+          "pinyin": "míngnián",
+          "meaningEs": "el próximo año"
+        },
+        {
+          "hanzi": "现在",
+          "pinyin": "xiànzài",
+          "meaningEs": "ahora"
+        }
+      ],
+      "explanationEs": "Si mañana es martes (星期二), entonces hoy (今天) es lunes."
+    },
+    {
+      "id": 31,
+      "hskLevel": 1,
+      "category": "Tiempo",
+      "sentence": "___我去了北京，今天回来了。",
+      "fullSentence": "昨天我去了北京，今天回来了。",
+      "pinyin": "___ wǒ qù le Běijīng, jīntiān huílai le.",
+      "fullPinyin": "zuótiān wǒ qù le Běijīng, jīntiān huílai le.",
+      "translationEs": "Ayer fui a Pekín y hoy he vuelto.",
+      "answer": "昨天",
+      "answerPinyin": "zuótiān",
+      "answerMeaningEs": "ayer",
+      "options": [
+        {
+          "hanzi": "明天",
+          "pinyin": "míngtiān",
+          "meaningEs": "mañana"
+        },
+        {
+          "hanzi": "昨天",
+          "pinyin": "zuótiān",
+          "meaningEs": "ayer"
+        },
+        {
+          "hanzi": "下午",
+          "pinyin": "xiàwǔ",
+          "meaningEs": "por la tarde"
+        },
+        {
+          "hanzi": "中午",
+          "pinyin": "zhōngwǔ",
+          "meaningEs": "mediodía"
+        }
+      ],
+      "explanationEs": "La acción en pasado con 了 contrastada con 今天 («hoy») exige 昨天 («ayer»)."
+    },
+    {
+      "id": 32,
+      "hskLevel": 1,
+      "category": "Conjunción 和",
+      "sentence": "我喜欢苹果___香蕉。",
+      "fullSentence": "我喜欢苹果和香蕉。",
+      "pinyin": "Wǒ xǐhuan píngguǒ ___ xiāngjiāo.",
+      "fullPinyin": "Wǒ xǐhuan píngguǒ hé xiāngjiāo.",
+      "translationEs": "Me gustan las manzanas y los plátanos.",
+      "answer": "和",
+      "answerPinyin": "hé",
+      "answerMeaningEs": "y (une sustantivos)",
+      "options": [
+        {
+          "hanzi": "也",
+          "pinyin": "yě",
+          "meaningEs": "también"
+        },
+        {
+          "hanzi": "都",
+          "pinyin": "dōu",
+          "meaningEs": "todos"
+        },
+        {
+          "hanzi": "和",
+          "pinyin": "hé",
+          "meaningEs": "y (une sustantivos)"
+        },
+        {
+          "hanzi": "在",
+          "pinyin": "zài",
+          "meaningEs": "en"
+        }
+      ],
+      "explanationEs": "和 (hé) une sustantivos o pronombres («manzanas y plátanos»)."
+    },
+    {
+      "id": 33,
+      "hskLevel": 1,
+      "category": "Personas",
+      "sentence": "前面那个人是___？",
+      "fullSentence": "前面那个人是谁？",
+      "pinyin": "Qiánmiàn nàge rén shì ___?",
+      "fullPinyin": "Qiánmiàn nàge rén shì shéi?",
+      "translationEs": "¿Quién es esa persona de delante?",
+      "answer": "谁",
+      "answerPinyin": "shéi",
+      "answerMeaningEs": "quién",
+      "options": [
+        {
+          "hanzi": "谁",
+          "pinyin": "shéi",
+          "meaningEs": "quién"
+        },
+        {
+          "hanzi": "什么",
+          "pinyin": "shénme",
+          "meaningEs": "qué"
+        },
+        {
+          "hanzi": "哪儿",
+          "pinyin": "nǎr",
+          "meaningEs": "dónde"
+        },
+        {
+          "hanzi": "几",
+          "pinyin": "jǐ",
+          "meaningEs": "cuántos"
+        }
+      ],
+      "explanationEs": "谁 (shéi) pregunta por la identidad de una persona («quién»)."
+    },
+    {
+      "id": 34,
+      "hskLevel": 1,
+      "category": "Cómo / Modo",
+      "sentence": "这个汉字___写？",
+      "fullSentence": "这个汉字怎么写？",
+      "pinyin": "Zhège Hànzì ___ xiě?",
+      "fullPinyin": "Zhège Hànzì zěnme xiě?",
+      "translationEs": "¿Cómo se escribe este Hanzi?",
+      "answer": "怎么",
+      "answerPinyin": "zěnme",
+      "answerMeaningEs": "cómo",
+      "options": [
+        {
+          "hanzi": "什么",
+          "pinyin": "shénme",
+          "meaningEs": "qué"
+        },
+        {
+          "hanzi": "谁",
+          "pinyin": "shéi",
+          "meaningEs": "quién"
+        },
+        {
+          "hanzi": "哪儿",
+          "pinyin": "nǎr",
+          "meaningEs": "dónde"
+        },
+        {
+          "hanzi": "怎么",
+          "pinyin": "zěnme",
+          "meaningEs": "cómo"
+        }
+      ],
+      "explanationEs": "怎么 + verbo pregunta «cómo» se realiza una acción."
+    },
+    {
+      "id": 35,
+      "hskLevel": 1,
+      "category": "Opinión",
+      "sentence": "北京的天气___？",
+      "fullSentence": "北京的天气怎么样？",
+      "pinyin": "Běijīng de tiānqì ___?",
+      "fullPinyin": "Běijīng de tiānqì zěnmeyàng?",
+      "translationEs": "¿Qué tal está el tiempo en Pekín?",
+      "answer": "怎么样",
+      "answerPinyin": "zěnmeyàng",
+      "answerMeaningEs": "qué tal / cómo es",
+      "options": [
+        {
+          "hanzi": "什么",
+          "pinyin": "shénme",
+          "meaningEs": "qué"
+        },
+        {
+          "hanzi": "怎么样",
+          "pinyin": "zěnmeyàng",
+          "meaningEs": "qué tal / cómo es"
+        },
+        {
+          "hanzi": "多少",
+          "pinyin": "duōshao",
+          "meaningEs": "cuánto"
+        },
+        {
+          "hanzi": "谁",
+          "pinyin": "shéi",
+          "meaningEs": "quién"
+        }
+      ],
+      "explanationEs": "怎么样 (zěnmeyàng) al final pregunta «qué tal» o pide una valoración."
+    },
+    {
+      "id": 36,
+      "hskLevel": 1,
+      "category": "Cortesía",
+      "sentence": "___，请问火车站在哪儿？",
+      "fullSentence": "对不起，请问火车站在哪儿？",
+      "pinyin": "___, qǐngwèn huǒchēzhàn zài nǎr?",
+      "fullPinyin": "duìbuqǐ, qǐngwèn huǒchēzhàn zài nǎr?",
+      "translationEs": "Perdona, ¿dónde está la estación de tren?",
+      "answer": "对不起",
+      "answerPinyin": "duìbuqǐ",
+      "answerMeaningEs": "perdón / disculpa",
+      "options": [
+        {
+          "hanzi": "对不起",
+          "pinyin": "duìbuqǐ",
+          "meaningEs": "perdón / disculpa"
+        },
+        {
+          "hanzi": "再见",
+          "pinyin": "zàijiàn",
+          "meaningEs": "adiós"
+        },
+        {
+          "hanzi": "谢谢",
+          "pinyin": "xièxie",
+          "meaningEs": "gracias"
+        },
+        {
+          "hanzi": "不客气",
+          "pinyin": "bú kèqi",
+          "meaningEs": "de nada"
+        }
+      ],
+      "explanationEs": "对不起 (duìbuqǐ) sirve para disculparse o pedir atención con cortesía."
+    },
+    {
+      "id": 37,
+      "hskLevel": 1,
+      "category": "Cortesía",
+      "sentence": "—谢谢你！ —___！",
+      "fullSentence": "—谢谢你！ —不客气！",
+      "pinyin": "—Xièxie nǐ! —___!",
+      "fullPinyin": "—Xièxie nǐ! —bú kèqi!",
+      "translationEs": "—¡Gracias! —¡De nada!",
+      "answer": "不客气",
+      "answerPinyin": "bú kèqi",
+      "answerMeaningEs": "de nada",
+      "options": [
+        {
+          "hanzi": "对不起",
+          "pinyin": "duìbuqǐ",
+          "meaningEs": "lo siento"
+        },
+        {
+          "hanzi": "没关系",
+          "pinyin": "méi guānxi",
+          "meaningEs": "no pasa nada"
+        },
+        {
+          "hanzi": "不客气",
+          "pinyin": "bú kèqi",
+          "meaningEs": "de nada"
+        },
+        {
+          "hanzi": "再见",
+          "pinyin": "zàijiàn",
+          "meaningEs": "adiós"
+        }
+      ],
+      "explanationEs": "La respuesta natural a 谢谢 (gracias) es 不客气 (de nada)."
+    },
+    {
+      "id": 38,
+      "hskLevel": 1,
+      "category": "Cortesía",
+      "sentence": "—对不起！ —___！",
+      "fullSentence": "—对不起！ —没关系！",
+      "pinyin": "—Duìbuqǐ! —___!",
+      "fullPinyin": "—Duìbuqǐ! —méi guānxi!",
+      "translationEs": "—¡Lo siento! —¡No pasa nada!",
+      "answer": "没关系",
+      "answerPinyin": "méi guānxi",
+      "answerMeaningEs": "no pasa nada",
+      "options": [
+        {
+          "hanzi": "不客气",
+          "pinyin": "bú kèqi",
+          "meaningEs": "de nada"
+        },
+        {
+          "hanzi": "没关系",
+          "pinyin": "méi guānxi",
+          "meaningEs": "no pasa nada"
+        },
+        {
+          "hanzi": "谢谢",
+          "pinyin": "xièxie",
+          "meaningEs": "gracias"
+        },
+        {
+          "hanzi": "你好",
+          "pinyin": "nǐ hǎo",
+          "meaningEs": "hola"
+        }
+      ],
+      "explanationEs": "La respuesta estándar a 对不起 (lo siento) es 没关系 (no importa / no pasa nada)."
+    },
+    {
+      "id": 39,
+      "hskLevel": 1,
+      "category": "Relaciones",
+      "sentence": "很高兴___你！",
+      "fullSentence": "很高兴认识你！",
+      "pinyin": "Hěn gāoxìng ___ nǐ!",
+      "fullPinyin": "Hěn gāoxìng rènshi nǐ!",
+      "translationEs": "¡Mucho gusto en conocerte!",
+      "answer": "认识",
+      "answerPinyin": "rènshi",
+      "answerMeaningEs": "conocer (a alguien)",
+      "options": [
+        {
+          "hanzi": "认识",
+          "pinyin": "rènshi",
+          "meaningEs": "conocer (a alguien)"
+        },
+        {
+          "hanzi": "看见",
+          "pinyin": "kànjiàn",
+          "meaningEs": "ver"
+        },
+        {
+          "hanzi": "学习",
+          "pinyin": "xuéxí",
+          "meaningEs": "estudiar"
+        },
+        {
+          "hanzi": "工作",
+          "pinyin": "gōngzuò",
+          "meaningEs": "trabajar"
+        }
+      ],
+      "explanationEs": "很高兴认识你 es la expresión habitual para «encantado de conocerte»."
+    },
+    {
+      "id": 40,
+      "hskLevel": 1,
+      "category": "Lugar de residencia",
+      "sentence": "王老师___在学校旁边。",
+      "fullSentence": "王老师住在学校旁边。",
+      "pinyin": "Wáng lǎoshī ___ zài xuéxiào pángbiān.",
+      "fullPinyin": "Wáng lǎoshī zhù zài xuéxiào pángbiān.",
+      "translationEs": "El profesor Wang vive al lado de la escuela.",
+      "answer": "住",
+      "answerPinyin": "zhù",
+      "answerMeaningEs": "vivir / residir",
+      "options": [
+        {
+          "hanzi": "吃",
+          "pinyin": "chī",
+          "meaningEs": "comer"
+        },
+        {
+          "hanzi": "喝",
+          "pinyin": "hē",
+          "meaningEs": "beber"
+        },
+        {
+          "hanzi": "看",
+          "pinyin": "kàn",
+          "meaningEs": "mirar"
+        },
+        {
+          "hanzi": "住",
+          "pinyin": "zhù",
+          "meaningEs": "vivir / residir"
+        }
+      ],
+      "explanationEs": "住在 (zhù zài) significa «vivir en»."
+    },
+    {
+      "id": 41,
+      "hskLevel": 1,
+      "category": "Profesiones y trabajo",
+      "sentence": "我爸爸在医院___，他是医生。",
+      "fullSentence": "我爸爸在医院工作，他是医生。",
+      "pinyin": "Wǒ bàba zài yīyuàn ___, tā shì yīshēng.",
+      "fullPinyin": "Wǒ bàba zài yīyuàn gōngzuò, tā shì yīshēng.",
+      "translationEs": "Mi padre trabaja en el hospital, es médico.",
+      "answer": "工作",
+      "answerPinyin": "gōngzuò",
+      "answerMeaningEs": "trabajar",
+      "options": [
+        {
+          "hanzi": "睡觉",
+          "pinyin": "shuìjiào",
+          "meaningEs": "dormir"
+        },
+        {
+          "hanzi": "工作",
+          "pinyin": "gōngzuò",
+          "meaningEs": "trabajar"
+        },
+        {
+          "hanzi": "学习",
+          "pinyin": "xuéxí",
+          "meaningEs": "estudiar"
+        },
+        {
+          "hanzi": "买东西",
+          "pinyin": "mǎi dōngxi",
+          "meaningEs": "hacer compras"
+        }
+      ],
+      "explanationEs": "在 + lugar + 工作 indica dónde trabaja una persona."
+    },
+    {
+      "id": 42,
+      "hskLevel": 1,
+      "category": "Rutina diaria",
+      "sentence": "晚上十一点了我去___。",
+      "fullSentence": "晚上十一点了我去睡觉。",
+      "pinyin": "Wǎnshang shíyī diǎn le wǒ qù ___.",
+      "fullPinyin": "Wǎnshang shíyī diǎn le wǒ qù shuìjiào.",
+      "translationEs": "Ya son las once de la noche, me voy a dormir.",
+      "answer": "睡觉",
+      "answerPinyin": "shuìjiào",
+      "answerMeaningEs": "dormir",
+      "options": [
+        {
+          "hanzi": "睡觉",
+          "pinyin": "shuìjiào",
+          "meaningEs": "dormir"
+        },
+        {
+          "hanzi": "工作",
+          "pinyin": "gōngzuò",
+          "meaningEs": "trabajar"
+        },
+        {
+          "hanzi": "下雨",
+          "pinyin": "xià yǔ",
+          "meaningEs": "llover"
+        },
+        {
+          "hanzi": "说话",
+          "pinyin": "shuōhuà",
+          "meaningEs": "hablar"
+        }
+      ],
+      "explanationEs": "睡觉 (shuìjiào) es el verbo «dormir»."
+    },
+    {
+      "id": 43,
+      "hskLevel": 1,
+      "category": "Adjetivos",
+      "sentence": "这条裙子很___，我很喜欢。",
+      "fullSentence": "这条裙子很漂亮，我很喜欢。",
+      "pinyin": "Zhè tiáo qúnzi hěn ___, wǒ hěn xǐhuan.",
+      "fullPinyin": "Zhè tiáo qúnzi hěn piàoliang, wǒ hěn xǐhuan.",
+      "translationEs": "Esta falda es muy bonita, me gusta mucho.",
+      "answer": "漂亮",
+      "answerPinyin": "piàoliang",
+      "answerMeaningEs": "bonito / guapa",
+      "options": [
+        {
+          "hanzi": "冷",
+          "pinyin": "lěng",
+          "meaningEs": "frío"
+        },
+        {
+          "hanzi": "热",
+          "pinyin": "rè",
+          "meaningEs": "caliente"
+        },
+        {
+          "hanzi": "漂亮",
+          "pinyin": "piàoliang",
+          "meaningEs": "bonito / guapa"
+        },
+        {
+          "hanzi": "高兴",
+          "pinyin": "gāoxìng",
+          "meaningEs": "contento"
+        }
+      ],
+      "explanationEs": "漂亮 (piàoliang) describe algo o alguien bonito/atractivo."
+    },
+    {
+      "id": 44,
+      "hskLevel": 1,
+      "category": "Adjetivos",
+      "sentence": "今天是我的生日，我非常___。",
+      "fullSentence": "今天是我的生日，我非常高兴。",
+      "pinyin": "Jīntiān shì wǒ de shēngrì, wǒ fēicháng ___.",
+      "fullPinyin": "Jīntiān shì wǒ de shēngrì, wǒ fēicháng gāoxìng.",
+      "translationEs": "Hoy es mi cumpleaños, estoy muy contento.",
+      "answer": "高兴",
+      "answerPinyin": "gāoxìng",
+      "answerMeaningEs": "contento / feliz",
+      "options": [
+        {
+          "hanzi": "冷",
+          "pinyin": "lěng",
+          "meaningEs": "frío"
+        },
+        {
+          "hanzi": "高兴",
+          "pinyin": "gāoxìng",
+          "meaningEs": "contento / feliz"
+        },
+        {
+          "hanzi": "小",
+          "pinyin": "xiǎo",
+          "meaningEs": "pequeño"
+        },
+        {
+          "hanzi": "少",
+          "pinyin": "shǎo",
+          "meaningEs": "poco"
+        }
+      ],
+      "explanationEs": "高兴 (gāoxìng) significa «contento / alegre»."
+    },
+    {
+      "id": 45,
+      "hskLevel": 1,
+      "category": "Posición espacial",
+      "sentence": "椅子在桌子的___。",
+      "fullSentence": "椅子在桌子的后面。",
+      "pinyin": "Yǐzi zài zhuōzi de ___.",
+      "fullPinyin": "Yǐzi zài zhuōzi de hòumiàn.",
+      "translationEs": "La silla está detrás de la mesa.",
+      "answer": "后面",
+      "answerPinyin": "hòumiàn",
+      "answerMeaningEs": "detrás",
+      "options": [
+        {
+          "hanzi": "里面",
+          "pinyin": "lǐmiàn",
+          "meaningEs": "dentro"
+        },
+        {
+          "hanzi": "上面",
+          "pinyin": "shàngmiàn",
+          "meaningEs": "encima"
+        },
+        {
+          "hanzi": "前面",
+          "pinyin": "qiánmiàn",
+          "meaningEs": "delante"
+        },
+        {
+          "hanzi": "后面",
+          "pinyin": "hòumiàn",
+          "meaningEs": "detrás"
+        }
+      ],
+      "explanationEs": "后面 (hòumiàn) significa «detrás / parte trasera»."
+    },
+    {
+      "id": 46,
+      "hskLevel": 1,
+      "category": "Posición espacial",
+      "sentence": "书包___有三本书。",
+      "fullSentence": "书包里面有三本书。",
+      "pinyin": "Shūbāo ___ yǒu sān běn shū.",
+      "fullPinyin": "Shūbāo lǐmiàn yǒu sān běn shū.",
+      "translationEs": "Dentro de la mochila hay tres libros.",
+      "answer": "里面",
+      "answerPinyin": "lǐmiàn",
+      "answerMeaningEs": "dentro",
+      "options": [
+        {
+          "hanzi": "里面",
+          "pinyin": "lǐmiàn",
+          "meaningEs": "dentro"
+        },
+        {
+          "hanzi": "前面",
+          "pinyin": "qiánmiàn",
+          "meaningEs": "delante"
+        },
+        {
+          "hanzi": "后面",
+          "pinyin": "hòumiàn",
+          "meaningEs": "detrás"
+        },
+        {
+          "hanzi": "下面",
+          "pinyin": "xiàmiàn",
+          "meaningEs": "debajo"
+        }
+      ],
+      "explanationEs": "里面 (lǐmiàn) indica el interior de un objeto o lugar («dentro»)."
+    },
+    {
+      "id": 47,
+      "hskLevel": 1,
+      "category": "Partícula 了",
+      "sentence": "昨天我买___一些水果。",
+      "fullSentence": "昨天我买了一些水果。",
+      "pinyin": "Zuótiān wǒ mǎi ___ yìxiē shuǐguǒ.",
+      "fullPinyin": "Zuótiān wǒ mǎi le yìxiē shuǐguǒ.",
+      "translationEs": "Ayer compré algo de fruta.",
+      "answer": "了",
+      "answerPinyin": "le",
+      "answerMeaningEs": "acción completada",
+      "options": [
+        {
+          "hanzi": "的",
+          "pinyin": "de",
+          "meaningEs": "posesivo"
+        },
+        {
+          "hanzi": "吗",
+          "pinyin": "ma",
+          "meaningEs": "interrogativo"
+        },
+        {
+          "hanzi": "了",
+          "pinyin": "le",
+          "meaningEs": "acción completada"
+        },
+        {
+          "hanzi": "呢",
+          "pinyin": "ne",
+          "meaningEs": "¿y...?"
+        }
+      ],
+      "explanationEs": "了 (le) justo después del verbo marca que la acción de comprar se completó."
+    },
+    {
+      "id": 48,
+      "hskLevel": 1,
+      "category": "Cantidad",
+      "sentence": "公园里的人很___。",
+      "fullSentence": "公园里的人很多。",
+      "pinyin": "Gōngyuán lǐ de rén hěn ___.",
+      "fullPinyin": "Gōngyuán lǐ de rén hěn duō.",
+      "translationEs": "En el parque hay mucha gente.",
+      "answer": "多",
+      "answerPinyin": "duō",
+      "answerMeaningEs": "mucho / numeroso",
+      "options": [
+        {
+          "hanzi": "大",
+          "pinyin": "dà",
+          "meaningEs": "grande"
+        },
+        {
+          "hanzi": "多",
+          "pinyin": "duō",
+          "meaningEs": "mucho / numeroso"
+        },
+        {
+          "hanzi": "热",
+          "pinyin": "rè",
+          "meaningEs": "caliente"
+        },
+        {
+          "hanzi": "好",
+          "pinyin": "hǎo",
+          "meaningEs": "bueno"
+        }
+      ],
+      "explanationEs": "En chino «mucha gente» se expresa con el adjetivo predicativo 人很多."
+    },
+    {
+      "id": 49,
+      "hskLevel": 1,
+      "category": "Compras",
+      "sentence": "妈妈去商店___米饭和水果了。",
+      "fullSentence": "妈妈去商店买米饭和水果了。",
+      "pinyin": "Māma qù shāngdiàn ___ mǐfàn hé shuǐguǒ le.",
+      "fullPinyin": "Māma qù shāngdiàn mǎi mǐfàn hé shuǐguǒ le.",
+      "translationEs": "Mamá fue a la tienda a comprar arroz y fruta.",
+      "answer": "买",
+      "answerPinyin": "mǎi",
+      "answerMeaningEs": "comprar",
+      "options": [
+        {
+          "hanzi": "买",
+          "pinyin": "mǎi",
+          "meaningEs": "comprar"
+        },
+        {
+          "hanzi": "读",
+          "pinyin": "dú",
+          "meaningEs": "leer"
+        },
+        {
+          "hanzi": "写",
+          "pinyin": "xiě",
+          "meaningEs": "escribir"
+        },
+        {
+          "hanzi": "住",
+          "pinyin": "zhù",
+          "meaningEs": "vivir"
+        }
+      ],
+      "explanationEs": "买 (mǎi) significa «comprar» (cuidado de no confundirlo con 卖 mài, vender)."
+    },
+    {
+      "id": 50,
+      "hskLevel": 1,
+      "category": "Comida y cocina",
+      "sentence": "妈妈___的菜非常好吃。",
+      "fullSentence": "妈妈做的菜非常好吃。",
+      "pinyin": "Māma ___ de cài fēicháng hǎochī.",
+      "fullPinyin": "Māma zuò de cài fēicháng hǎochī.",
+      "translationEs": "La comida que cocina mamá está riquísima.",
+      "answer": "做",
+      "answerPinyin": "zuò",
+      "answerMeaningEs": "hacer / cocinar",
+      "options": [
+        {
+          "hanzi": "看",
+          "pinyin": "kàn",
+          "meaningEs": "ver"
+        },
+        {
+          "hanzi": "听",
+          "pinyin": "tīng",
+          "meaningEs": "escuchar"
+        },
+        {
+          "hanzi": "做",
+          "pinyin": "zuò",
+          "meaningEs": "hacer / cocinar"
+        },
+        {
+          "hanzi": "回",
+          "pinyin": "huí",
+          "meaningEs": "regresar"
+        }
+      ],
+      "explanationEs": "做菜 (zuò cài) significa «cocinar / preparar platos»."
+    },
+    {
+      "id": 51,
+      "hskLevel": 2,
+      "category": "Comparaciones con 比",
+      "sentence": "哥哥___我高一点儿。",
+      "fullSentence": "哥哥比我高一点儿。",
+      "pinyin": "Gēge ___ wǒ gāo yìdiǎnr.",
+      "fullPinyin": "Gēge bǐ wǒ gāo yìdiǎnr.",
+      "translationEs": "Mi hermano mayor es un poco más alto que yo.",
+      "answer": "比",
+      "answerPinyin": "bǐ",
+      "answerMeaningEs": "que (comparación)",
+      "options": [
+        {
+          "hanzi": "比",
+          "pinyin": "bǐ",
+          "meaningEs": "que (comparación)"
+        },
+        {
+          "hanzi": "从",
+          "pinyin": "cóng",
+          "meaningEs": "desde"
+        },
+        {
+          "hanzi": "离",
+          "pinyin": "lí",
+          "meaningEs": "a distancia de"
+        },
+        {
+          "hanzi": "往",
+          "pinyin": "wǎng",
+          "meaningEs": "hacia"
+        }
+      ],
+      "explanationEs": "La estructura A + 比 + B + adjetivo compara A con B («más alto que yo»)."
+    },
+    {
+      "id": 52,
+      "hskLevel": 2,
+      "category": "Experiencia con 过",
+      "sentence": "你去___中国吗？",
+      "fullSentence": "你去过中国吗？",
+      "pinyin": "Nǐ qù ___ Zhōngguó ma?",
+      "fullPinyin": "Nǐ qù guo Zhōngguó ma?",
+      "translationEs": "¿Has estado alguna vez en China?",
+      "answer": "过",
+      "answerPinyin": "guo",
+      "answerMeaningEs": "experiencia pasada",
+      "options": [
+        {
+          "hanzi": "了",
+          "pinyin": "le",
+          "meaningEs": "acción completada"
+        },
+        {
+          "hanzi": "过",
+          "pinyin": "guo",
+          "meaningEs": "experiencia pasada"
+        },
+        {
+          "hanzi": "着",
+          "pinyin": "zhe",
+          "meaningEs": "estado continuo"
+        },
+        {
+          "hanzi": "得",
+          "pinyin": "de",
+          "meaningEs": "complemento de grado"
+        }
+      ],
+      "explanationEs": "Verbo + 过 (guo) expresa una experiencia vivida alguna vez en el pasado."
+    },
+    {
+      "id": 53,
+      "hskLevel": 2,
+      "category": "Acción en curso",
+      "sentence": "他___看报纸呢，别打扰他。",
+      "fullSentence": "他正在看报纸呢，别打扰他。",
+      "pinyin": "Tā ___ kàn bàozhǐ ne, bié dǎrǎo tā.",
+      "fullPinyin": "Tā zhèngzài kàn bàozhǐ ne, bié dǎrǎo tā.",
+      "translationEs": "Él está leyendo el periódico ahora mismo, no le molestes.",
+      "answer": "正在",
+      "answerPinyin": "zhèngzài",
+      "answerMeaningEs": "estar haciendo (en curso)",
+      "options": [
+        {
+          "hanzi": "已经",
+          "pinyin": "yǐjīng",
+          "meaningEs": "ya"
+        },
+        {
+          "hanzi": "以前",
+          "pinyin": "yǐqián",
+          "meaningEs": "antes"
+        },
+        {
+          "hanzi": "正在",
+          "pinyin": "zhèngzài",
+          "meaningEs": "estar haciendo (en curso)"
+        },
+        {
+          "hanzi": "以后",
+          "pinyin": "yǐhòu",
+          "meaningEs": "después"
+        }
+      ],
+      "explanationEs": "正在 + verbo + 呢 indica que la acción ocurre exactamente en este momento."
+    },
+    {
+      "id": 54,
+      "hskLevel": 2,
+      "category": "Estado continuo 着",
+      "sentence": "教室的门开___呢。",
+      "fullSentence": "教室的门开着呢。",
+      "pinyin": "Jiàoshì de mén kāi ___ ne.",
+      "fullPinyin": "Jiàoshì de mén kāi zhe ne.",
+      "translationEs": "La puerta del aula está abierta.",
+      "answer": "着",
+      "answerPinyin": "zhe",
+      "answerMeaningEs": "estado continuo",
+      "options": [
+        {
+          "hanzi": "过",
+          "pinyin": "guo",
+          "meaningEs": "experiencia"
+        },
+        {
+          "hanzi": "的",
+          "pinyin": "de",
+          "meaningEs": "posesivo"
+        },
+        {
+          "hanzi": "吗",
+          "pinyin": "ma",
+          "meaningEs": "interrogativo"
+        },
+        {
+          "hanzi": "着",
+          "pinyin": "zhe",
+          "meaningEs": "estado continuo"
+        }
+      ],
+      "explanationEs": "开着 (kāi zhe) describe el estado resultante continuo («permanecer abierta»)."
+    },
+    {
+      "id": 55,
+      "hskLevel": 2,
+      "category": "Causa y efecto",
+      "sentence": "___下雨了，所以我没去跑步。",
+      "fullSentence": "因为下雨了，所以我没去跑步。",
+      "pinyin": "___ xià yǔ le, suǒyǐ wǒ méi qù pǎobù.",
+      "fullPinyin": "yīnwèi xià yǔ le, suǒyǐ wǒ méi qù pǎobù.",
+      "translationEs": "Como llovió, no fui a correr.",
+      "answer": "因为",
+      "answerPinyin": "yīnwèi",
+      "answerMeaningEs": "porque / como",
+      "options": [
+        {
+          "hanzi": "因为",
+          "pinyin": "yīnwèi",
+          "meaningEs": "porque / como"
+        },
+        {
+          "hanzi": "虽然",
+          "pinyin": "suīrán",
+          "meaningEs": "aunque"
+        },
+        {
+          "hanzi": "但是",
+          "pinyin": "dànshì",
+          "meaningEs": "pero"
+        },
+        {
+          "hanzi": "如果",
+          "pinyin": "rúguǒ",
+          "meaningEs": "si (condicional)"
+        }
+      ],
+      "explanationEs": "因为…所以… forma la pareja «porque / como…, por eso…»."
+    },
+    {
+      "id": 56,
+      "hskLevel": 2,
+      "category": "Concesivas",
+      "sentence": "虽然汉字很难，___我很喜欢学。",
+      "fullSentence": "虽然汉字很难，但是我很喜欢学。",
+      "pinyin": "Suīrán Hànzì hěn nán, ___ wǒ hěn xǐhuan xué.",
+      "fullPinyin": "Suīrán Hànzì hěn nán, dànshì wǒ hěn xǐhuan xué.",
+      "translationEs": "Aunque los Hanzi son difíciles, me gusta mucho estudiarlos.",
+      "answer": "但是",
+      "answerPinyin": "dànshì",
+      "answerMeaningEs": "pero / sin embargo",
+      "options": [
+        {
+          "hanzi": "所以",
+          "pinyin": "suǒyǐ",
+          "meaningEs": "por eso"
+        },
+        {
+          "hanzi": "但是",
+          "pinyin": "dànshì",
+          "meaningEs": "pero / sin embargo"
+        },
+        {
+          "hanzi": "因为",
+          "pinyin": "yīnwèi",
+          "meaningEs": "porque"
+        },
+        {
+          "hanzi": "而且",
+          "pinyin": "érqiě",
+          "meaningEs": "además"
+        }
+      ],
+      "explanationEs": "En chino 虽然 («aunque») se empareja habitualmente con 但是 («pero»)."
+    },
+    {
+      "id": 57,
+      "hskLevel": 2,
+      "category": "Distancia con 离",
+      "sentence": "我家___学校很近，走路只要十分钟。",
+      "fullSentence": "我家离学校很近，走路只要十分钟。",
+      "pinyin": "Wǒ jiā ___ xuéxiào hěn jìn, zǒulù zhǐ yào shí fēnzhōng.",
+      "fullPinyin": "Wǒ jiā lí xuéxiào hěn jìn, zǒulù zhǐ yào shí fēnzhōng.",
+      "translationEs": "Mi casa está muy cerca de la escuela, a pie son solo diez minutos.",
+      "answer": "离",
+      "answerPinyin": "lí",
+      "answerMeaningEs": "separado de / distancia",
+      "options": [
+        {
+          "hanzi": "比",
+          "pinyin": "bǐ",
+          "meaningEs": "comparación"
+        },
+        {
+          "hanzi": "从",
+          "pinyin": "cóng",
+          "meaningEs": "desde"
+        },
+        {
+          "hanzi": "离",
+          "pinyin": "lí",
+          "meaningEs": "separado de / distancia"
+        },
+        {
+          "hanzi": "给",
+          "pinyin": "gěi",
+          "meaningEs": "para / dar"
+        }
+      ],
+      "explanationEs": "A + 离 + B + 近/远 mide la distancia entre dos lugares."
+    },
+    {
+      "id": 58,
+      "hskLevel": 2,
+      "category": "Origen con 从",
+      "sentence": "___北京到上海坐飞机要两个小时。",
+      "fullSentence": "从北京到上海坐飞机要两个小时。",
+      "pinyin": "___ Běijīng dào Shànghǎi zuò fēijī yào liǎng gè xiǎoshí.",
+      "fullPinyin": "cóng Běijīng dào Shànghǎi zuò fēijī yào liǎng gè xiǎoshí.",
+      "translationEs": "De Pekín a Shanghái en avión se tardan dos horas.",
+      "answer": "从",
+      "answerPinyin": "cóng",
+      "answerMeaningEs": "desde",
+      "options": [
+        {
+          "hanzi": "从",
+          "pinyin": "cóng",
+          "meaningEs": "desde"
+        },
+        {
+          "hanzi": "离",
+          "pinyin": "lí",
+          "meaningEs": "a distancia de"
+        },
+        {
+          "hanzi": "比",
+          "pinyin": "bǐ",
+          "meaningEs": "más que"
+        },
+        {
+          "hanzi": "向",
+          "pinyin": "xiàng",
+          "meaningEs": "hacia"
+        }
+      ],
+      "explanationEs": "从 A 到 B significa «desde A hasta B» (en espacio o en tiempo)."
+    },
+    {
+      "id": 59,
+      "hskLevel": 2,
+      "category": "Complemento 得",
+      "sentence": "她说汉语说___非常流利。",
+      "fullSentence": "她说汉语说得非常流利。",
+      "pinyin": "Tā shuō Hànyǔ shuō ___ fēicháng liúlì.",
+      "fullPinyin": "Tā shuō Hànyǔ shuō de fēicháng liúlì.",
+      "translationEs": "Ella habla chino con mucha fluidez.",
+      "answer": "得",
+      "answerPinyin": "de",
+      "answerMeaningEs": "complemento de grado/modo",
+      "options": [
+        {
+          "hanzi": "的",
+          "pinyin": "de",
+          "meaningEs": "posesivo / modificador"
+        },
+        {
+          "hanzi": "地",
+          "pinyin": "de",
+          "meaningEs": "adverbial antes de verbo"
+        },
+        {
+          "hanzi": "了",
+          "pinyin": "le",
+          "meaningEs": "completado"
+        },
+        {
+          "hanzi": "得",
+          "pinyin": "de",
+          "meaningEs": "complemento de grado/modo"
+        }
+      ],
+      "explanationEs": "Verbo + 得 (de) + adjetivo evalúa cómo se realiza una acción."
+    },
+    {
+      "id": 60,
+      "hskLevel": 2,
+      "category": "Complemento de resultado",
+      "sentence": "今天的作业我已经写___了。",
+      "fullSentence": "今天的作业我已经写完了。",
+      "pinyin": "Jīntiān de zuòyè wǒ yǐjīng xiě ___ le.",
+      "fullPinyin": "Jīntiān de zuòyè wǒ yǐjīng xiě wán le.",
+      "translationEs": "Ya he terminado de escribir los deberes de hoy.",
+      "answer": "完",
+      "answerPinyin": "wán",
+      "answerMeaningEs": "terminar",
+      "options": [
+        {
+          "hanzi": "到",
+          "pinyin": "dào",
+          "meaningEs": "llegar / conseguir"
+        },
+        {
+          "hanzi": "完",
+          "pinyin": "wán",
+          "meaningEs": "terminar"
+        },
+        {
+          "hanzi": "见",
+          "pinyin": "jiàn",
+          "meaningEs": "percibir"
+        },
+        {
+          "hanzi": "错",
+          "pinyin": "cuò",
+          "meaningEs": "equivocarse"
+        }
+      ],
+      "explanationEs": "写完 (xiě wán) añade el complemento de resultado 完 («terminar de escribir»)."
+    },
+    {
+      "id": 61,
+      "hskLevel": 2,
+      "category": "Ya / Tiempo",
+      "sentence": "已经九点了，我们快___上课吧。",
+      "fullSentence": "已经九点了，我们快去上课吧。",
+      "pinyin": "Yǐjīng jiǔ diǎn le, wǒmen kuài ___ shàngkè ba.",
+      "fullPinyin": "Yǐjīng jiǔ diǎn le, wǒmen kuài qù shàngkè ba.",
+      "translationEs": "Ya son las nueve, vamos pronto a clase.",
+      "answer": "去",
+      "answerPinyin": "qù",
+      "answerMeaningEs": "ir",
+      "options": [
+        {
+          "hanzi": "去",
+          "pinyin": "qù",
+          "meaningEs": "ir"
+        },
+        {
+          "hanzi": "回",
+          "pinyin": "huí",
+          "meaningEs": "volver"
+        },
+        {
+          "hanzi": "住",
+          "pinyin": "zhù",
+          "meaningEs": "vivir"
+        },
+        {
+          "hanzi": "问",
+          "pinyin": "wèn",
+          "meaningEs": "preguntar"
+        }
+      ],
+      "explanationEs": "快去上课吧 significa «¡vamos rápido a clase!»."
+    },
+    {
+      "id": 62,
+      "hskLevel": 2,
+      "category": "Adverbio 已经",
+      "sentence": "他___学了两年汉语了。",
+      "fullSentence": "他已经学了两年汉语了。",
+      "pinyin": "Tā ___ xué le liǎng nián Hànyǔ le.",
+      "fullPinyin": "Tā yǐjīng xué le liǎng nián Hànyǔ le.",
+      "translationEs": "Él ya lleva dos años estudiando chino.",
+      "answer": "已经",
+      "answerPinyin": "yǐjīng",
+      "answerMeaningEs": "ya",
+      "options": [
+        {
+          "hanzi": "正在",
+          "pinyin": "zhèngzài",
+          "meaningEs": "en este momento"
+        },
+        {
+          "hanzi": "还",
+          "pinyin": "hái",
+          "meaningEs": "todavía"
+        },
+        {
+          "hanzi": "已经",
+          "pinyin": "yǐjīng",
+          "meaningEs": "ya"
+        },
+        {
+          "hanzi": "再",
+          "pinyin": "zài",
+          "meaningEs": "otra vez (futuro)"
+        }
+      ],
+      "explanationEs": "已经…了 indica que algo ya ha sucedido o lleva un tiempo ocurriendo."
+    },
+    {
+      "id": 63,
+      "hskLevel": 2,
+      "category": "Superlativo 最",
+      "sentence": "在所有水果里，我___喜欢吃西瓜。",
+      "fullSentence": "在所有水果里，我最喜欢吃西瓜。",
+      "pinyin": "Zài suǒyǒu shuǐguǒ lǐ, wǒ ___ xǐhuan chī xīguā.",
+      "fullPinyin": "Zài suǒyǒu shuǐguǒ lǐ, wǒ zuì xǐhuan chī xīguā.",
+      "translationEs": "Entre todas las frutas, la que más me gusta comer es la sandía.",
+      "answer": "最",
+      "answerPinyin": "zuì",
+      "answerMeaningEs": "el más / lo que más",
+      "options": [
+        {
+          "hanzi": "最",
+          "pinyin": "zuì",
+          "meaningEs": "el más / lo que más"
+        },
+        {
+          "hanzi": "更",
+          "pinyin": "gèng",
+          "meaningEs": "aún más"
+        },
+        {
+          "hanzi": "很",
+          "pinyin": "hěn",
+          "meaningEs": "muy"
+        },
+        {
+          "hanzi": "真",
+          "pinyin": "zhēn",
+          "meaningEs": "de verdad"
+        }
+      ],
+      "explanationEs": "最 (zuì) forma el superlativo: 最喜欢 («lo que más gusta»)."
+    },
+    {
+      "id": 64,
+      "hskLevel": 2,
+      "category": "Futuro con 要",
+      "sentence": "天阴了，快___下雨了。",
+      "fullSentence": "天阴了，快要下雨了。",
+      "pinyin": "Tiān yīn le, kuài ___ xià yǔ le.",
+      "fullPinyin": "Tiān yīn le, kuài yào xià yǔ le.",
+      "translationEs": "Se ha nublado, está a punto de llover.",
+      "answer": "要",
+      "answerPinyin": "yào",
+      "answerMeaningEs": "estar a punto de",
+      "options": [
+        {
+          "hanzi": "能",
+          "pinyin": "néng",
+          "meaningEs": "poder"
+        },
+        {
+          "hanzi": "要",
+          "pinyin": "yào",
+          "meaningEs": "estar a punto de"
+        },
+        {
+          "hanzi": "会",
+          "pinyin": "huì",
+          "meaningEs": "saber"
+        },
+        {
+          "hanzi": "想",
+          "pinyin": "xiǎng",
+          "meaningEs": "querer"
+        }
+      ],
+      "explanationEs": "快要…了 indica que un suceso es inminente («está a punto de llover»)."
+    },
+    {
+      "id": 65,
+      "hskLevel": 2,
+      "category": "Repetición 再",
+      "sentence": "我没听清楚，请你___说一遍。",
+      "fullSentence": "我没听清楚，请你再说一遍。",
+      "pinyin": "Wǒ méi tīng qīngchu, qǐng nǐ ___ shuō yí biàn.",
+      "fullPinyin": "Wǒ méi tīng qīngchu, qǐng nǐ zài shuō yí biàn.",
+      "translationEs": "No lo oí bien, por favor dilo otra vez.",
+      "answer": "再",
+      "answerPinyin": "zài",
+      "answerMeaningEs": "otra vez (aún por ocurrir)",
+      "options": [
+        {
+          "hanzi": "也",
+          "pinyin": "yě",
+          "meaningEs": "también"
+        },
+        {
+          "hanzi": "还",
+          "pinyin": "hái",
+          "meaningEs": "todavía"
+        },
+        {
+          "hanzi": "再",
+          "pinyin": "zài",
+          "meaningEs": "otra vez (aún por ocurrir)"
+        },
+        {
+          "hanzi": "都",
+          "pinyin": "dōu",
+          "meaningEs": "todos"
+        }
+      ],
+      "explanationEs": "再 (zài) indica una repetición futura o una petición («dilo de nuevo»)."
+    },
+    {
+      "id": 66,
+      "hskLevel": 2,
+      "category": "Todavía 还",
+      "sentence": "已经十点了，他___没起床。",
+      "fullSentence": "已经十点了，他还没起床。",
+      "pinyin": "Yǐjīng shí diǎn le, tā ___ méi qǐchuáng.",
+      "fullPinyin": "Yǐjīng shí diǎn le, tā hái méi qǐchuáng.",
+      "translationEs": "Ya son las diez y todavía no se ha levantado.",
+      "answer": "还",
+      "answerPinyin": "hái",
+      "answerMeaningEs": "todavía / aún",
+      "options": [
+        {
+          "hanzi": "还",
+          "pinyin": "hái",
+          "meaningEs": "todavía / aún"
+        },
+        {
+          "hanzi": "再",
+          "pinyin": "zài",
+          "meaningEs": "otra vez"
+        },
+        {
+          "hanzi": "就",
+          "pinyin": "jiù",
+          "meaningEs": "enseguida / ya"
+        },
+        {
+          "hanzi": "最",
+          "pinyin": "zuì",
+          "meaningEs": "el más"
+        }
+      ],
+      "explanationEs": "还没 (hái méi) significa «todavía no»."
+    },
+    {
+      "id": 67,
+      "hskLevel": 2,
+      "category": "Rapidez con 就",
+      "sentence": "我吃完早饭___去上班。",
+      "fullSentence": "我吃完早饭就去上班。",
+      "pinyin": "Wǒ chī wán zǎofàn ___ qù shàngbān.",
+      "fullPinyin": "Wǒ chī wán zǎofàn jiù qù shàngbān.",
+      "translationEs": "En cuanto termino de desayunar, me voy a trabajar.",
+      "answer": "就",
+      "answerPinyin": "jiù",
+      "answerMeaningEs": "enseguida / entonces",
+      "options": [
+        {
+          "hanzi": "也",
+          "pinyin": "yě",
+          "meaningEs": "también"
+        },
+        {
+          "hanzi": "还",
+          "pinyin": "hái",
+          "meaningEs": "todavía"
+        },
+        {
+          "hanzi": "再",
+          "pinyin": "zài",
+          "meaningEs": "otra vez"
+        },
+        {
+          "hanzi": "就",
+          "pinyin": "jiù",
+          "meaningEs": "enseguida / entonces"
+        }
+      ],
+      "explanationEs": "就 (jiù) enlaza dos acciones inmediatas («termino y enseguida voy»)."
+    },
+    {
+      "id": 68,
+      "hskLevel": 2,
+      "category": "Preposición 给",
+      "sentence": "明天是妹妹的生日，我想___她买一本书。",
+      "fullSentence": "明天是妹妹的生日，我想给她买一本书。",
+      "pinyin": "Míngtiān shì mèimei de shēngrì, wǒ xiǎng ___ tā mǎi yì běn shū.",
+      "fullPinyin": "Míngtiān shì mèimei de shēngrì, wǒ xiǎng gěi tā mǎi yì běn shū.",
+      "translationEs": "Mañana es el cumpleaños de mi hermana menor, quiero comprarle un libro.",
+      "answer": "给",
+      "answerPinyin": "gěi",
+      "answerMeaningEs": "para / a (destinatario)",
+      "options": [
+        {
+          "hanzi": "离",
+          "pinyin": "lí",
+          "meaningEs": "a distancia de"
+        },
+        {
+          "hanzi": "给",
+          "pinyin": "gěi",
+          "meaningEs": "para / a (destinatario)"
+        },
+        {
+          "hanzi": "比",
+          "pinyin": "bǐ",
+          "meaningEs": "más que"
+        },
+        {
+          "hanzi": "从",
+          "pinyin": "cóng",
+          "meaningEs": "desde"
+        }
+      ],
+      "explanationEs": "给 + persona + verbo expresa el beneficiario de la acción («comprarle a ella»)."
+    },
+    {
+      "id": 69,
+      "hskLevel": 2,
+      "category": "Ayuda con 帮",
+      "sentence": "这个问题太难了，你能___我一下吗？",
+      "fullSentence": "这个问题太难了，你能帮我一下吗？",
+      "pinyin": "Zhège wèntí tài nán le, nǐ néng ___ wǒ yíxià ma?",
+      "fullPinyin": "Zhège wèntí tài nán le, nǐ néng bāng wǒ yíxià ma?",
+      "translationEs": "Esta pregunta es muy difícil, ¿puedes ayudarme un momento?",
+      "answer": "帮",
+      "answerPinyin": "bāng",
+      "answerMeaningEs": "ayudar",
+      "options": [
+        {
+          "hanzi": "帮",
+          "pinyin": "bāng",
+          "meaningEs": "ayudar"
+        },
+        {
+          "hanzi": "问",
+          "pinyin": "wèn",
+          "meaningEs": "preguntar"
+        },
+        {
+          "hanzi": "等",
+          "pinyin": "děng",
+          "meaningEs": "esperar"
+        },
+        {
+          "hanzi": "找",
+          "pinyin": "zhǎo",
+          "meaningEs": "buscar"
+        }
+      ],
+      "explanationEs": "帮我一下 significa «ayudarme un momento / echarme una mano»."
+    },
+    {
+      "id": 70,
+      "hskLevel": 2,
+      "category": "Preposición 对",
+      "sentence": "多喝水___身体很好。",
+      "fullSentence": "多喝水对身体很好。",
+      "pinyin": "Duō hē shuǐ ___ shēntǐ hěn hǎo.",
+      "fullPinyin": "Duō hē shuǐ duì shēntǐ hěn hǎo.",
+      "translationEs": "Beber mucha agua es muy bueno para la salud.",
+      "answer": "对",
+      "answerPinyin": "duì",
+      "answerMeaningEs": "para / hacia",
+      "options": [
+        {
+          "hanzi": "比",
+          "pinyin": "bǐ",
+          "meaningEs": "más que"
+        },
+        {
+          "hanzi": "从",
+          "pinyin": "cóng",
+          "meaningEs": "desde"
+        },
+        {
+          "hanzi": "对",
+          "pinyin": "duì",
+          "meaningEs": "para / hacia"
+        },
+        {
+          "hanzi": "离",
+          "pinyin": "lí",
+          "meaningEs": "lejos de"
+        }
+      ],
+      "explanationEs": "对…很好 expresa efecto o relación («muy bueno para el cuerpo»)."
+    },
+    {
+      "id": 71,
+      "hskLevel": 2,
+      "category": "Permiso 可以",
+      "sentence": "请问，我___坐在这儿吗？",
+      "fullSentence": "请问，我可以坐在这儿吗？",
+      "pinyin": "Qǐngwèn, wǒ ___ zuò zài zhèr ma?",
+      "fullPinyin": "Qǐngwèn, wǒ kěyǐ zuò zài zhèr ma?",
+      "translationEs": "Disculpa, ¿puedo sentarme aquí?",
+      "answer": "可以",
+      "answerPinyin": "kěyǐ",
+      "answerMeaningEs": "poder (permiso)",
+      "options": [
+        {
+          "hanzi": "希望",
+          "pinyin": "xīwàng",
+          "meaningEs": "esperar / desear"
+        },
+        {
+          "hanzi": "可以",
+          "pinyin": "kěyǐ",
+          "meaningEs": "poder (permiso)"
+        },
+        {
+          "hanzi": "准备",
+          "pinyin": "zhǔnbèi",
+          "meaningEs": "prepararse"
+        },
+        {
+          "hanzi": "觉得",
+          "pinyin": "juéde",
+          "meaningEs": "opinar / sentir"
+        }
+      ],
+      "explanationEs": "可以 (kěyǐ) es la forma educada habitual para pedir permiso."
+    },
+    {
+      "id": 72,
+      "hskLevel": 2,
+      "category": "Posibilidad 可能",
+      "sentence": "今天天很阴，下午___会下雨。",
+      "fullSentence": "今天天很阴，下午可能会下雨。",
+      "pinyin": "Jīntiān tiān hěn yīn, xiàwǔ ___ huì xià yǔ.",
+      "fullPinyin": "Jīntiān tiān hěn yīn, xiàwǔ kěnéng huì xià yǔ.",
+      "translationEs": "Hoy está muy nublado, es posible que llueva por la tarde.",
+      "answer": "可能",
+      "answerPinyin": "kěnéng",
+      "answerMeaningEs": "es posible / quizá",
+      "options": [
+        {
+          "hanzi": "可能",
+          "pinyin": "kěnéng",
+          "meaningEs": "es posible / quizá"
+        },
+        {
+          "hanzi": "已经",
+          "pinyin": "yǐjīng",
+          "meaningEs": "ya"
+        },
+        {
+          "hanzi": "正在",
+          "pinyin": "zhèngzài",
+          "meaningEs": "ahora mismo"
+        },
+        {
+          "hanzi": "非常",
+          "pinyin": "fēicháng",
+          "meaningEs": "extremadamente"
+        }
+      ],
+      "explanationEs": "可能 (kěnéng) expresa probabilidad («es posible que…»)."
+    },
+    {
+      "id": 73,
+      "hskLevel": 2,
+      "category": "Deseo 希望",
+      "sentence": "我___明年去中国旅游。",
+      "fullSentence": "我希望明年去中国旅游。",
+      "pinyin": "Wǒ ___ míngnián qù Zhōngguó lǚyóu.",
+      "fullPinyin": "Wǒ xīwàng míngnián qù Zhōngguó lǚyóu.",
+      "translationEs": "Espero viajar a China el año que viene.",
+      "answer": "希望",
+      "answerPinyin": "xīwàng",
+      "answerMeaningEs": "esperar / desear",
+      "options": [
+        {
+          "hanzi": "开始",
+          "pinyin": "kāishǐ",
+          "meaningEs": "empezar"
+        },
+        {
+          "hanzi": "介绍",
+          "pinyin": "jièshào",
+          "meaningEs": "presentar"
+        },
+        {
+          "hanzi": "告诉",
+          "pinyin": "gàosu",
+          "meaningEs": "decir / informar"
+        },
+        {
+          "hanzi": "希望",
+          "pinyin": "xīwàng",
+          "meaningEs": "esperar / desear"
+        }
+      ],
+      "explanationEs": "希望 (xīwàng) expresa un deseo o esperanza respecto al futuro."
+    },
+    {
+      "id": 74,
+      "hskLevel": 2,
+      "category": "Preparación 准备",
+      "sentence": "下周有汉语考试，我正在___。",
+      "fullSentence": "下周有汉语考试，我正在准备。",
+      "pinyin": "Xià zhōu yǒu Hànyǔ kǎoshì, wǒ zhèngzài ___.",
+      "fullPinyin": "Xià zhōu yǒu Hànyǔ kǎoshì, wǒ zhèngzài zhǔnbèi.",
+      "translationEs": "La semana que viene hay examen de chino y me estoy preparando.",
+      "answer": "准备",
+      "answerPinyin": "zhǔnbèi",
+      "answerMeaningEs": "preparar(se)",
+      "options": [
+        {
+          "hanzi": "休息",
+          "pinyin": "xiūxi",
+          "meaningEs": "descansar"
+        },
+        {
+          "hanzi": "准备",
+          "pinyin": "zhǔnbèi",
+          "meaningEs": "preparar(se)"
+        },
+        {
+          "hanzi": "旅游",
+          "pinyin": "lǚyóu",
+          "meaningEs": "viajar"
+        },
+        {
+          "hanzi": "唱歌",
+          "pinyin": "chànggē",
+          "meaningEs": "cantar"
+        }
+      ],
+      "explanationEs": "准备 (zhǔnbèi) significa «preparar» o «estar preparándose para algo»."
+    },
+    {
+      "id": 75,
+      "hskLevel": 2,
+      "category": "Salud",
+      "sentence": "他___了，今天没来上课。",
+      "fullSentence": "他生病了，今天没来上课。",
+      "pinyin": "Tā ___ le, jīntiān méi lái shàngkè.",
+      "fullPinyin": "Tā shēngbìng le, jīntiān méi lái shàngkè.",
+      "translationEs": "Se ha puesto enfermo, hoy no vino a clase.",
+      "answer": "生病",
+      "answerPinyin": "shēngbìng",
+      "answerMeaningEs": "enfermar",
+      "options": [
+        {
+          "hanzi": "生病",
+          "pinyin": "shēngbìng",
+          "meaningEs": "enfermar"
+        },
+        {
+          "hanzi": "跑步",
+          "pinyin": "pǎobù",
+          "meaningEs": "correr"
+        },
+        {
+          "hanzi": "游泳",
+          "pinyin": "yóuyǒng",
+          "meaningEs": "nadar"
+        },
+        {
+          "hanzi": "上班",
+          "pinyin": "shàngbān",
+          "meaningEs": "ir a trabajar"
+        }
+      ],
+      "explanationEs": "生病 (shēngbìng) significa «enfermar / ponerse malo»."
+    },
+    {
+      "id": 76,
+      "hskLevel": 2,
+      "category": "Salud y medicina",
+      "sentence": "医生说要多___，按时吃药。",
+      "fullSentence": "医生说要多休息，按时吃药。",
+      "pinyin": "Yīshēng shuō yào duō ___, ànshí chī yào.",
+      "fullPinyin": "Yīshēng shuō yào duō xiūxi, ànshí chī yào.",
+      "translationEs": "El médico dijo que hay que descansar mucho y tomar la medicina a tiempo.",
+      "answer": "休息",
+      "answerPinyin": "xiūxi",
+      "answerMeaningEs": "descansar",
+      "options": [
+        {
+          "hanzi": "考试",
+          "pinyin": "kǎoshì",
+          "meaningEs": "examinarse"
+        },
+        {
+          "hanzi": "跳舞",
+          "pinyin": "tiàowǔ",
+          "meaningEs": "bailar"
+        },
+        {
+          "hanzi": "休息",
+          "pinyin": "xiūxi",
+          "meaningEs": "descansar"
+        },
+        {
+          "hanzi": "旅游",
+          "pinyin": "lǚyóu",
+          "meaningEs": "hacer turismo"
+        }
+      ],
+      "explanationEs": "多休息 (duō xiūxi) es el consejo clásico «descansa mucho»."
+    },
+    {
+      "id": 77,
+      "hskLevel": 2,
+      "category": "Deportes",
+      "sentence": "周末我经常和朋友一起___篮球。",
+      "fullSentence": "周末我经常和朋友一起打篮球。",
+      "pinyin": "Zhōumò wǒ jīngcháng hé péngyou yìqǐ ___ lánqiú.",
+      "fullPinyin": "Zhōumò wǒ jīngcháng hé péngyou yìqǐ dǎ lánqiú.",
+      "translationEs": "Los fines de semana suelo jugar al baloncesto con amigos.",
+      "answer": "打",
+      "answerPinyin": "dǎ",
+      "answerMeaningEs": "jugar con las manos (baloncesto)",
+      "options": [
+        {
+          "hanzi": "踢",
+          "pinyin": "tī",
+          "meaningEs": "patear (fútbol)"
+        },
+        {
+          "hanzi": "打",
+          "pinyin": "dǎ",
+          "meaningEs": "jugar con las manos (baloncesto)"
+        },
+        {
+          "hanzi": "跑",
+          "pinyin": "pǎo",
+          "meaningEs": "correr"
+        },
+        {
+          "hanzi": "跳",
+          "pinyin": "tiào",
+          "meaningEs": "saltar"
+        }
+      ],
+      "explanationEs": "En chino los deportes de pelota con las manos usan 打 (打篮球, baloncesto)."
+    },
+    {
+      "id": 78,
+      "hskLevel": 2,
+      "category": "Deportes",
+      "sentence": "弟弟很喜欢在操场上___足球。",
+      "fullSentence": "弟弟很喜欢在操场上踢足球。",
+      "pinyin": "Dìdi hěn xǐhuan zài cāochǎng shàng ___ zúqiú.",
+      "fullPinyin": "Dìdi hěn xǐhuan zài cāochǎng shàng tī zúqiú.",
+      "translationEs": "A mi hermano pequeño le encanta jugar al fútbol en el campo.",
+      "answer": "踢",
+      "answerPinyin": "tī",
+      "answerMeaningEs": "patear / jugar al fútbol",
+      "options": [
+        {
+          "hanzi": "踢",
+          "pinyin": "tī",
+          "meaningEs": "patear / jugar al fútbol"
+        },
+        {
+          "hanzi": "打",
+          "pinyin": "dǎ",
+          "meaningEs": "golpear con la mano"
+        },
+        {
+          "hanzi": "唱",
+          "pinyin": "chàng",
+          "meaningEs": "cantar"
+        },
+        {
+          "hanzi": "穿",
+          "pinyin": "chuān",
+          "meaningEs": "ponerse ropa"
+        }
+      ],
+      "explanationEs": "El fútbol se juega con los pies, por eso se usa 踢 (tī): 踢足球."
+    },
+    {
+      "id": 79,
+      "hskLevel": 2,
+      "category": "Compras y precios",
+      "sentence": "这件衣服太___了，能便宜一点儿吗？",
+      "fullSentence": "这件衣服太贵了，能便宜一点儿吗？",
+      "pinyin": "Zhè jiàn yīfu tài ___ le, néng piányi yìdiǎnr ma?",
+      "fullPinyin": "Zhè jiàn yīfu tài guì le, néng piányi yìdiǎnr ma?",
+      "translationEs": "Esta prenda es demasiado cara, ¿puede ser un poco más barata?",
+      "answer": "贵",
+      "answerPinyin": "guì",
+      "answerMeaningEs": "caro",
+      "options": [
+        {
+          "hanzi": "近",
+          "pinyin": "jìn",
+          "meaningEs": "cerca"
+        },
+        {
+          "hanzi": "快",
+          "pinyin": "kuài",
+          "meaningEs": "rápido"
+        },
+        {
+          "hanzi": "新",
+          "pinyin": "xīn",
+          "meaningEs": "nuevo"
+        },
+        {
+          "hanzi": "贵",
+          "pinyin": "guì",
+          "meaningEs": "caro"
+        }
+      ],
+      "explanationEs": "贵 (guì, caro) es el antónimo directo de 便宜 (piányi, barato)."
+    },
+    {
+      "id": 80,
+      "hskLevel": 2,
+      "category": "Compras y precios",
+      "sentence": "那个商店的东西很___，很多人都去买。",
+      "fullSentence": "那个商店的东西很便宜，很多人都去买。",
+      "pinyin": "Nàge shāngdiàn de dōngxi hěn ___, hěn duō rén dōu qù mǎi.",
+      "fullPinyin": "Nàge shāngdiàn de dōngxi hěn piányi, hěn duō rén dōu qù mǎi.",
+      "translationEs": "Las cosas de esa tienda son muy baratas, mucha gente va a comprar.",
+      "answer": "便宜",
+      "answerPinyin": "piányi",
+      "answerMeaningEs": "barato",
+      "options": [
+        {
+          "hanzi": "便宜",
+          "pinyin": "piányi",
+          "meaningEs": "barato"
+        },
+        {
+          "hanzi": "累",
+          "pinyin": "lèi",
+          "meaningEs": "cansado"
+        },
+        {
+          "hanzi": "忙",
+          "pinyin": "máng",
+          "meaningEs": "ocupado"
+        },
+        {
+          "hanzi": "慢",
+          "pinyin": "màn",
+          "meaningEs": "lento"
+        }
+      ],
+      "explanationEs": "便宜 (piányi) significa «barato / económico»."
+    },
+    {
+      "id": 81,
+      "hskLevel": 2,
+      "category": "Ropa",
+      "sentence": "外面很冷，多___一件衣服吧。",
+      "fullSentence": "外面很冷，多穿一件衣服吧。",
+      "pinyin": "Wàimiàn hěn lěng, duō ___ yí jiàn yīfu ba.",
+      "fullPinyin": "Wàimiàn hěn lěng, duō chuān yí jiàn yīfu ba.",
+      "translationEs": "Hace mucho frío fuera, ponte una prenda más.",
+      "answer": "穿",
+      "answerPinyin": "chuān",
+      "answerMeaningEs": "ponerse / llevar ropa",
+      "options": [
+        {
+          "hanzi": "洗",
+          "pinyin": "xǐ",
+          "meaningEs": "lavar"
+        },
+        {
+          "hanzi": "穿",
+          "pinyin": "chuān",
+          "meaningEs": "ponerse / llevar ropa"
+        },
+        {
+          "hanzi": "卖",
+          "pinyin": "mài",
+          "meaningEs": "vender"
+        },
+        {
+          "hanzi": "送",
+          "pinyin": "sòng",
+          "meaningEs": "regalar / acompañar"
+        }
+      ],
+      "explanationEs": "穿 (chuān) es el verbo para vestirse o ponerse ropa y zapatos."
+    },
+    {
+      "id": 82,
+      "hskLevel": 2,
+      "category": "Verbos de comunicación",
+      "sentence": "请___我，图书馆怎么走？",
+      "fullSentence": "请告诉我，图书馆怎么走？",
+      "pinyin": "Qǐng ___ wǒ, túshūguǎn zěnme zǒu?",
+      "fullPinyin": "Qǐng gàosu wǒ, túshūguǎn zěnme zǒu?",
+      "translationEs": "Por favor dime, ¿cómo se va a la biblioteca?",
+      "answer": "告诉",
+      "answerPinyin": "gàosu",
+      "answerMeaningEs": "decir / informar",
+      "options": [
+        {
+          "hanzi": "问",
+          "pinyin": "wèn",
+          "meaningEs": "preguntar"
+        },
+        {
+          "hanzi": "找",
+          "pinyin": "zhǎo",
+          "meaningEs": "buscar"
+        },
+        {
+          "hanzi": "告诉",
+          "pinyin": "gàosu",
+          "meaningEs": "decir / informar"
+        },
+        {
+          "hanzi": "等",
+          "pinyin": "děng",
+          "meaningEs": "esperar"
+        }
+      ],
+      "explanationEs": "告诉我 (gàosu wǒ) significa «dime / infórmame»."
+    },
+    {
+      "id": 83,
+      "hskLevel": 2,
+      "category": "Verbos cotidianos",
+      "sentence": "你在___什么呢？我帮你一起找。",
+      "fullSentence": "你在找什么呢？我帮你一起找。",
+      "pinyin": "Nǐ zài ___ shénme ne? Wǒ bāng nǐ yìqǐ zhǎo.",
+      "fullPinyin": "Nǐ zài zhǎo shénme ne? Wǒ bāng nǐ yìqǐ zhǎo.",
+      "translationEs": "¿Qué estás buscando? Te ayudo a buscarlo.",
+      "answer": "找",
+      "answerPinyin": "zhǎo",
+      "answerMeaningEs": "buscar",
+      "options": [
+        {
+          "hanzi": "找",
+          "pinyin": "zhǎo",
+          "meaningEs": "buscar"
+        },
+        {
+          "hanzi": "等",
+          "pinyin": "děng",
+          "meaningEs": "esperar"
+        },
+        {
+          "hanzi": "卖",
+          "pinyin": "mài",
+          "meaningEs": "vender"
+        },
+        {
+          "hanzi": "笑",
+          "pinyin": "xiào",
+          "meaningEs": "reír"
+        }
+      ],
+      "explanationEs": "找 (zhǎo) significa «buscar» (y también «encontrar»)."
+    },
+    {
+      "id": 84,
+      "hskLevel": 2,
+      "category": "Verbos cotidianos",
+      "sentence": "请你在这儿___我五分钟，我马上来。",
+      "fullSentence": "请你在这儿等我五分钟，我马上来。",
+      "pinyin": "Qǐng nǐ zài zhèr ___ wǒ wǔ fēnzhōng, wǒ mǎshàng lái.",
+      "fullPinyin": "Qǐng nǐ zài zhèr děng wǒ wǔ fēnzhōng, wǒ mǎshàng lái.",
+      "translationEs": "Por favor espérame aquí cinco minutos, vengo enseguida.",
+      "answer": "等",
+      "answerPinyin": "děng",
+      "answerMeaningEs": "esperar",
+      "options": [
+        {
+          "hanzi": "找",
+          "pinyin": "zhǎo",
+          "meaningEs": "buscar"
+        },
+        {
+          "hanzi": "等",
+          "pinyin": "děng",
+          "meaningEs": "esperar"
+        },
+        {
+          "hanzi": "问",
+          "pinyin": "wèn",
+          "meaningEs": "preguntar"
+        },
+        {
+          "hanzi": "懂",
+          "pinyin": "dǒng",
+          "meaningEs": "entender"
+        }
+      ],
+      "explanationEs": "等 (děng) significa «esperar» (a alguien o algo)."
+    },
+    {
+      "id": 85,
+      "hskLevel": 2,
+      "category": "Comprensión",
+      "sentence": "老师讲得太快了，我没听___。",
+      "fullSentence": "老师讲得太快了，我没听懂。",
+      "pinyin": "Lǎoshī jiǎng de tài kuài le, wǒ méi tīng ___.",
+      "fullPinyin": "Lǎoshī jiǎng de tài kuài le, wǒ méi tīng dǒng.",
+      "translationEs": "El profesor explicó muy rápido, no lo entendí.",
+      "answer": "懂",
+      "answerPinyin": "dǒng",
+      "answerMeaningEs": "entender",
+      "options": [
+        {
+          "hanzi": "错",
+          "pinyin": "cuò",
+          "meaningEs": "equivocado"
+        },
+        {
+          "hanzi": "完",
+          "pinyin": "wán",
+          "meaningEs": "terminar"
+        },
+        {
+          "hanzi": "贵",
+          "pinyin": "guì",
+          "meaningEs": "caro"
+        },
+        {
+          "hanzi": "懂",
+          "pinyin": "dǒng",
+          "meaningEs": "entender"
+        }
+      ],
+      "explanationEs": "听懂 (tīng dǒng) significa «entender al escuchar»; 没听懂 = «no entendí»."
+    },
+    {
+      "id": 86,
+      "hskLevel": 2,
+      "category": "Vocabulario y significado",
+      "sentence": "请问，这个词是什么___？",
+      "fullSentence": "请问，这个词是什么意思？",
+      "pinyin": "Qǐngwèn, zhège cí shì shénme ___?",
+      "fullPinyin": "Qǐngwèn, zhège cí shì shénme yìsi?",
+      "translationEs": "Disculpa, ¿qué significa esta palabra?",
+      "answer": "意思",
+      "answerPinyin": "yìsi",
+      "answerMeaningEs": "significado",
+      "options": [
+        {
+          "hanzi": "意思",
+          "pinyin": "yìsi",
+          "meaningEs": "significado"
+        },
+        {
+          "hanzi": "问题",
+          "pinyin": "wèntí",
+          "meaningEs": "pregunta / problema"
+        },
+        {
+          "hanzi": "时间",
+          "pinyin": "shíjiān",
+          "meaningEs": "tiempo"
+        },
+        {
+          "hanzi": "事情",
+          "pinyin": "shìqing",
+          "meaningEs": "asunto"
+        }
+      ],
+      "explanationEs": "什么意思 (shénme yìsi) es la forma natural de preguntar «¿qué significa?»."
+    },
+    {
+      "id": 87,
+      "hskLevel": 2,
+      "category": "Clase y dudas",
+      "sentence": "同学们，你们还有什么___吗？",
+      "fullSentence": "同学们，你们还有什么问题吗？",
+      "pinyin": "Tóngxuémen, nǐmen hái yǒu shénme ___ ma?",
+      "fullPinyin": "Tóngxuémen, nǐmen hái yǒu shénme wèntí ma?",
+      "translationEs": "Compañeros, ¿tenéis alguna pregunta más?",
+      "answer": "问题",
+      "answerPinyin": "wèntí",
+      "answerMeaningEs": "pregunta / duda",
+      "options": [
+        {
+          "hanzi": "意思",
+          "pinyin": "yìsi",
+          "meaningEs": "significado"
+        },
+        {
+          "hanzi": "问题",
+          "pinyin": "wèntí",
+          "meaningEs": "pregunta / duda"
+        },
+        {
+          "hanzi": "颜色",
+          "pinyin": "yánsè",
+          "meaningEs": "color"
+        },
+        {
+          "hanzi": "名字",
+          "pinyin": "míngzi",
+          "meaningEs": "nombre"
+        }
+      ],
+      "explanationEs": "有问题 significa «tener una pregunta o duda»."
+    },
+    {
+      "id": 88,
+      "hskLevel": 2,
+      "category": "Frecuencia con 次",
+      "sentence": "这部电影我已经看了三___了。",
+      "fullSentence": "这部电影我已经看了三次了。",
+      "pinyin": "Zhè bù diànyǐng wǒ yǐjīng kàn le sān ___ le.",
+      "fullPinyin": "Zhè bù diànyǐng wǒ yǐjīng kàn le sān cì le.",
+      "translationEs": "Ya he visto esta película tres veces.",
+      "answer": "次",
+      "answerPinyin": "cì",
+      "answerMeaningEs": "veces",
+      "options": [
+        {
+          "hanzi": "个",
+          "pinyin": "gè",
+          "meaningEs": "clasificador general"
+        },
+        {
+          "hanzi": "件",
+          "pinyin": "jiàn",
+          "meaningEs": "prendas / asuntos"
+        },
+        {
+          "hanzi": "次",
+          "pinyin": "cì",
+          "meaningEs": "veces"
+        },
+        {
+          "hanzi": "张",
+          "pinyin": "zhāng",
+          "meaningEs": "objetos planos"
+        }
+      ],
+      "explanationEs": "次 (cì) es el clasificador verbal para contar cuántas «veces» sucede algo."
+    },
+    {
+      "id": 89,
+      "hskLevel": 2,
+      "category": "Cada día 每",
+      "sentence": "我___天早上七点起床。",
+      "fullSentence": "我每天早上七点起床。",
+      "pinyin": "Wǒ ___ tiān zǎoshang qī diǎn qǐchuáng.",
+      "fullPinyin": "Wǒ měi tiān zǎoshang qī diǎn qǐchuáng.",
+      "translationEs": "Me levanto cada día a las siete de la mañana.",
+      "answer": "每",
+      "answerPinyin": "měi",
+      "answerMeaningEs": "cada",
+      "options": [
+        {
+          "hanzi": "每",
+          "pinyin": "měi",
+          "meaningEs": "cada"
+        },
+        {
+          "hanzi": "最",
+          "pinyin": "zuì",
+          "meaningEs": "el más"
+        },
+        {
+          "hanzi": "真",
+          "pinyin": "zhēn",
+          "meaningEs": "realmente"
+        },
+        {
+          "hanzi": "很",
+          "pinyin": "hěn",
+          "meaningEs": "muy"
+        }
+      ],
+      "explanationEs": "每天 (měitiān) significa «todos los días / cada día»."
+    },
+    {
+      "id": 90,
+      "hskLevel": 2,
+      "category": "Imperativo negativo 别",
+      "sentence": "太晚了，___看手机了，快睡觉吧。",
+      "fullSentence": "太晚了，别看手机了，快睡觉吧。",
+      "pinyin": "Tài wǎn le, ___ kàn shǒujī le, kuài shuìjiào ba.",
+      "fullPinyin": "Tài wǎn le, bié kàn shǒujī le, kuài shuìjiào ba.",
+      "translationEs": "Es muy tarde, no mires más el móvil, vete a dormir ya.",
+      "answer": "别",
+      "answerPinyin": "bié",
+      "answerMeaningEs": "no hagas... (prohibición)",
+      "options": [
+        {
+          "hanzi": "没",
+          "pinyin": "méi",
+          "meaningEs": "no (pasado)"
+        },
+        {
+          "hanzi": "很",
+          "pinyin": "hěn",
+          "meaningEs": "muy"
+        },
+        {
+          "hanzi": "最",
+          "pinyin": "zuì",
+          "meaningEs": "el más"
+        },
+        {
+          "hanzi": "别",
+          "pinyin": "bié",
+          "meaningEs": "no hagas... (prohibición)"
+        }
+      ],
+      "explanationEs": "别 (bié) + verbo + 了 expresa «no hagas más… / deja de…»."
+    },
+    {
+      "id": 91,
+      "hskLevel": 2,
+      "category": "Regalos y envíos",
+      "sentence": "朋友___给我一块非常好看的手表。",
+      "fullSentence": "朋友送给我一块非常好看的手表。",
+      "pinyin": "Péngyou ___ gěi wǒ yí kuài fēicháng hǎokàn de shǒubiǎo.",
+      "fullPinyin": "Péngyou sòng gěi wǒ yí kuài fēicháng hǎokàn de shǒubiǎo.",
+      "translationEs": "Un amigo me regaló un reloj de pulsera muy bonito.",
+      "answer": "送",
+      "answerPinyin": "sòng",
+      "answerMeaningEs": "regalar / entregar",
+      "options": [
+        {
+          "hanzi": "卖",
+          "pinyin": "mài",
+          "meaningEs": "vender"
+        },
+        {
+          "hanzi": "送",
+          "pinyin": "sòng",
+          "meaningEs": "regalar / entregar"
+        },
+        {
+          "hanzi": "洗",
+          "pinyin": "xǐ",
+          "meaningEs": "lavar"
+        },
+        {
+          "hanzi": "等",
+          "pinyin": "děng",
+          "meaningEs": "esperar"
+        }
+      ],
+      "explanationEs": "送给 (sòng gěi) significa «regalar a alguien»."
+    },
+    {
+      "id": 92,
+      "hskLevel": 2,
+      "category": "Transporte público",
+      "sentence": "去机场坐___最快，不会堵车。",
+      "fullSentence": "去机场坐地铁最快，不会堵车。",
+      "pinyin": "Qù jīchǎng zuò ___ zuì kuài, bú huì dǔchē.",
+      "fullPinyin": "Qù jīchǎng zuò dìtiě zuì kuài, bú huì dǔchē.",
+      "translationEs": "Para ir al aeropuerto, ir en metro es lo más rápido, no hay atascos.",
+      "answer": "地铁",
+      "answerPinyin": "dìtiě",
+      "answerMeaningEs": "metro",
+      "options": [
+        {
+          "hanzi": "地铁",
+          "pinyin": "dìtiě",
+          "meaningEs": "metro"
+        },
+        {
+          "hanzi": "教室",
+          "pinyin": "jiàoshì",
+          "meaningEs": "aula"
+        },
+        {
+          "hanzi": "房间",
+          "pinyin": "fángjiān",
+          "meaningEs": "habitación"
+        },
+        {
+          "hanzi": "报纸",
+          "pinyin": "bàozhǐ",
+          "meaningEs": "periódico"
+        }
+      ],
+      "explanationEs": "地铁 (dìtiě) es el «metro» (literalmente «hierro subterráneo»)."
+    },
+    {
+      "id": 93,
+      "hskLevel": 2,
+      "category": "Comida y restaurante",
+      "sentence": "___，请给我一杯咖啡。",
+      "fullSentence": "服务员，请给我一杯咖啡。",
+      "pinyin": "___, qǐng gěi wǒ yì bēi kāfēi.",
+      "fullPinyin": "fúwùyuán, qǐng gěi wǒ yì bēi kāfēi.",
+      "translationEs": "Camarero, por favor póngame un café.",
+      "answer": "服务员",
+      "answerPinyin": "fúwùyuán",
+      "answerMeaningEs": "camarero / empleado",
+      "options": [
+        {
+          "hanzi": "丈夫",
+          "pinyin": "zhàngfu",
+          "meaningEs": "marido"
+        },
+        {
+          "hanzi": "妻子",
+          "pinyin": "qīzi",
+          "meaningEs": "esposa"
+        },
+        {
+          "hanzi": "服务员",
+          "pinyin": "fúwùyuán",
+          "meaningEs": "camarero / empleado"
+        },
+        {
+          "hanzi": "同学",
+          "pinyin": "tóngxué",
+          "meaningEs": "compañero de clase"
+        }
+      ],
+      "explanationEs": "服务员 (fúwùyuán) se usa en restaurantes y hoteles para llamar al camarero/personal."
+    },
+    {
+      "id": 94,
+      "hskLevel": 2,
+      "category": "Clima HSK 2",
+      "sentence": "今天是___天，太阳很大，我们去公园吧。",
+      "fullSentence": "今天是晴天，太阳很大，我们去公园吧。",
+      "pinyin": "Jīntiān shì ___ tiān, tàiyáng hěn dà, wǒmen qù gōngyuán ba.",
+      "fullPinyin": "Jīntiān shì qíng tiān, tàiyáng hěn dà, wǒmen qù gōngyuán ba.",
+      "translationEs": "Hoy es un día soleado, hace mucho sol, vamos al parque.",
+      "answer": "晴",
+      "answerPinyin": "qíng",
+      "answerMeaningEs": "soleado / despejado",
+      "options": [
+        {
+          "hanzi": "晴",
+          "pinyin": "qíng",
+          "meaningEs": "soleado / despejado"
+        },
+        {
+          "hanzi": "阴",
+          "pinyin": "yīn",
+          "meaningEs": "nublado"
+        },
+        {
+          "hanzi": "雪",
+          "pinyin": "xuě",
+          "meaningEs": "nieve"
+        },
+        {
+          "hanzi": "慢",
+          "pinyin": "màn",
+          "meaningEs": "lento"
+        }
+      ],
+      "explanationEs": "晴天 (qíngtiān) significa «día despejado / soleado»."
+    },
+    {
+      "id": 95,
+      "hskLevel": 2,
+      "category": "Clima HSK 2",
+      "sentence": "冬天的北京常常下___，非常漂亮。",
+      "fullSentence": "冬天的北京常常下雪，非常漂亮。",
+      "pinyin": "Dōngtiān de Běijīng chángcháng xià ___, fēicháng piàoliang.",
+      "fullPinyin": "Dōngtiān de Běijīng chángcháng xià xuě, fēicháng piàoliang.",
+      "translationEs": "En invierno en Pekín suele nevar, es muy bonito.",
+      "answer": "雪",
+      "answerPinyin": "xuě",
+      "answerMeaningEs": "nieve",
+      "options": [
+        {
+          "hanzi": "晴",
+          "pinyin": "qíng",
+          "meaningEs": "despejado"
+        },
+        {
+          "hanzi": "雪",
+          "pinyin": "xuě",
+          "meaningEs": "nieve"
+        },
+        {
+          "hanzi": "茶",
+          "pinyin": "chá",
+          "meaningEs": "té"
+        },
+        {
+          "hanzi": "药",
+          "pinyin": "yào",
+          "meaningEs": "medicina"
+        }
+      ],
+      "explanationEs": "下雪 (xià xuě) significa «nevar»."
+    },
+    {
+      "id": 96,
+      "hskLevel": 2,
+      "category": "Ubicación relativa",
+      "sentence": "银行在医院的___，很容易找到。",
+      "fullSentence": "银行在医院的旁边，很容易找到。",
+      "pinyin": "Yínháng zài yīyuàn de ___, hěn róngyì zhǎodào.",
+      "fullPinyin": "Yínháng zài yīyuàn de pángbiān, hěn róngyì zhǎodào.",
+      "translationEs": "El banco está al lado del hospital, es muy fácil encontrarlo.",
+      "answer": "旁边",
+      "answerPinyin": "pángbiān",
+      "answerMeaningEs": "al lado",
+      "options": [
+        {
+          "hanzi": "时候",
+          "pinyin": "shíhou",
+          "meaningEs": "momento"
+        },
+        {
+          "hanzi": "小时",
+          "pinyin": "xiǎoshí",
+          "meaningEs": "hora (duración)"
+        },
+        {
+          "hanzi": "事情",
+          "pinyin": "shìqing",
+          "meaningEs": "asunto"
+        },
+        {
+          "hanzi": "旁边",
+          "pinyin": "pángbiān",
+          "meaningEs": "al lado"
+        }
+      ],
+      "explanationEs": "旁边 (pángbiān) indica proximidad lateral («al lado de»)."
+    },
+    {
+      "id": 97,
+      "hskLevel": 2,
+      "category": "Ubicación relativa",
+      "sentence": "请往___转，前面就是火车站。",
+      "fullSentence": "请往左边转，前面就是火车站。",
+      "pinyin": "Qǐng wǎng ___ zhuǎn, qiánmiàn jiù shì huǒchēzhàn.",
+      "fullPinyin": "Qǐng wǎng zuǒbiān zhuǎn, qiánmiàn jiù shì huǒchēzhàn.",
+      "translationEs": "Por favor gira a la izquierda, justo delante está la estación de tren.",
+      "answer": "左边",
+      "answerPinyin": "zuǒbiān",
+      "answerMeaningEs": "izquierda",
+      "options": [
+        {
+          "hanzi": "左边",
+          "pinyin": "zuǒbiān",
+          "meaningEs": "izquierda"
+        },
+        {
+          "hanzi": "外面",
+          "pinyin": "wàimiàn",
+          "meaningEs": "fuera"
+        },
+        {
+          "hanzi": "上面",
+          "pinyin": "shàngmiàn",
+          "meaningEs": "encima"
+        },
+        {
+          "hanzi": "里面",
+          "pinyin": "lǐmiàn",
+          "meaningEs": "dentro"
+        }
+      ],
+      "explanationEs": "往左边转 significa «girar hacia la izquierda»."
+    },
+    {
+      "id": 98,
+      "hskLevel": 2,
+      "category": "Estado de ánimo",
+      "sentence": "今天工作太多了，我现在非常___。",
+      "fullSentence": "今天工作太多了，我现在非常累。",
+      "pinyin": "Jīntiān gōngzuò tài duō le, wǒ xiànzài fēicháng ___.",
+      "fullPinyin": "Jīntiān gōngzuò tài duō le, wǒ xiànzài fēicháng lèi.",
+      "translationEs": "Hoy ha habido demasiado trabajo, ahora estoy muy cansado.",
+      "answer": "累",
+      "answerPinyin": "lèi",
+      "answerMeaningEs": "cansado",
+      "options": [
+        {
+          "hanzi": "新",
+          "pinyin": "xīn",
+          "meaningEs": "nuevo"
+        },
+        {
+          "hanzi": "远",
+          "pinyin": "yuǎn",
+          "meaningEs": "lejos"
+        },
+        {
+          "hanzi": "累",
+          "pinyin": "lèi",
+          "meaningEs": "cansado"
+        },
+        {
+          "hanzi": "白",
+          "pinyin": "bái",
+          "meaningEs": "blanco"
+        }
+      ],
+      "explanationEs": "累 (lèi) significa «cansado»."
+    },
+    {
+      "id": 99,
+      "hskLevel": 2,
+      "category": "Viajes",
+      "sentence": "我们打算坐___去上海，只要两个小时。",
+      "fullSentence": "我们打算坐飞机去上海，只要两个小时。",
+      "pinyin": "Wǒmen dǎsuàn zuò ___ qù Shànghǎi, zhǐ yào liǎng gè xiǎoshí.",
+      "fullPinyin": "Wǒmen dǎsuàn zuò fēijī qù Shànghǎi, zhǐ yào liǎng gè xiǎoshí.",
+      "translationEs": "Pensamos ir en avión a Shanghái, solo son dos horas.",
+      "answer": "飞机",
+      "answerPinyin": "fēijī",
+      "answerMeaningEs": "avión",
+      "options": [
+        {
+          "hanzi": "船",
+          "pinyin": "chuán",
+          "meaningEs": "barco"
+        },
+        {
+          "hanzi": "飞机",
+          "pinyin": "fēijī",
+          "meaningEs": "avión"
+        },
+        {
+          "hanzi": "房间",
+          "pinyin": "fángjiān",
+          "meaningEs": "habitación"
+        },
+        {
+          "hanzi": "手表",
+          "pinyin": "shǒubiǎo",
+          "meaningEs": "reloj"
+        }
+      ],
+      "explanationEs": "坐飞机 (zuò fēijī) significa «ir en avión»."
+    },
+    {
+      "id": 100,
+      "hskLevel": 2,
+      "category": "Comenzar 开始",
+      "sentence": "电影八点___，我们七点半出发吧。",
+      "fullSentence": "电影八点开始，我们七点半出发吧。",
+      "pinyin": "Diànyǐng bā diǎn ___, wǒmen qī diǎn bàn chūfā ba.",
+      "fullPinyin": "Diànyǐng bā diǎn kāishǐ, wǒmen qī diǎn bàn chūfā ba.",
+      "translationEs": "La película empieza a las ocho, salgamos a las siete y media.",
+      "answer": "开始",
+      "answerPinyin": "kāishǐ",
+      "answerMeaningEs": "empezar / comenzar",
+      "options": [
+        {
+          "hanzi": "开始",
+          "pinyin": "kāishǐ",
+          "meaningEs": "empezar / comenzar"
+        },
+        {
+          "hanzi": "介绍",
+          "pinyin": "jièshào",
+          "meaningEs": "presentar"
+        },
+        {
+          "hanzi": "休息",
+          "pinyin": "xiūxi",
+          "meaningEs": "descansar"
+        },
+        {
+          "hanzi": "游泳",
+          "pinyin": "yóuyǒng",
+          "meaningEs": "nadar"
+        }
+      ],
+      "explanationEs": "开始 (kāishǐ) significa «empezar / dar comienzo»."
+    }
+  ]
+}
